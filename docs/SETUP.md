@@ -72,7 +72,7 @@ clone rather than in your home directory, and does not send usage analytics.
 ```bash
 python code/1_data_preprocessing/verify_data.py    # every image present and byte-identical
 python code/protocol/check_environment.py          # GPU, driver, CUDA, cuDNN, packages, data, weights
-python code/protocol/test_protocol.py              # 23 protocol tests, no GPU
+python code/protocol/test_protocol.py              # protocol tests, no GPU
 python code/protocol/cv_harness.py --describe      # 117 pool / 23 test, no overlap
 ```
 

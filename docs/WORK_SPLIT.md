@@ -8,8 +8,8 @@ by committing those directories; the stage tables are then built from all of
 them by `python code/protocol/aggregate.py --all`.
 
 **Stages are sequential** — 2 → 3 → 4 → 5 → 6 → 7 — because each consumes the
-previous one's output (stage 5 tunes the configuration stage 4 ranks; stages 6
-and 7 read stage 5's `TUNED_HP.yaml`). Parallelism exists only within a stage.
+previous one's output (stage 4 ranks stage 3's units; stages 6 and 7 read
+stage 5's `TUNED_HP.yaml`). Parallelism exists only within a stage.
 
 Before taking a unit: `docs/SETUP.md` steps 1–6 pass on your machine, the tree
 is clean, and `IML_MACHINE` is set. After finishing it: `git add` the unit

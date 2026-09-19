@@ -1,0 +1,3 @@
+# SHA-256 over the sorted `path<TAB>sha256` lines of every image; see
+# code/1_data_preprocessing/verify_data.py. <digest>  <corpus>  <images>
+c99d7ab25798b74d44ac636dd09e370198e43c5e6ec335ad860590719f395832  dataset_final_140pacientes  3036

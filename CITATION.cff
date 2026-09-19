@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Biological Sex Determination in Cadavers Using Deep Learning Algorithms from Computed Tomography Images of Pelvis and Skull — code"
+abstract: >-
+  Training, evaluation and verification code for skull-and-pelvis sex
+  determination from volume-rendered post-mortem CT projections: a
+  seven-architecture benchmark, model-size and augmentation screening,
+  multi-criteria ranking, cross-validated genetic hyperparameter search,
+  subject-level cross-validation and a single held-out evaluation.
+type: software
+license: MIT
+authors: &authors
+  - given-names: "Giovanna Herculano"
+    family-names: "Tormena"
+    email: "giovannatormena@usp.br"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Davi Nascimento"
+    family-names: "Araújo"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Germano Coimbra Soares"
+    family-names: "de Carvalho"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Gustavo Bruno"
+    family-names: "Centenaro"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Rafael Janowski"
+    family-names: "Pozzer"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Rodrigo Akira Azevedo"
+    family-names: "Kurosawa"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Danilo Aires"
+    family-names: "Alves"
+    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+  - given-names: "Filipe Thiago Xavier"
+    family-names: "de Campos"
+    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+  - given-names: "Pedro Henrique Macedo"
+    family-names: "dos Santos"
+    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+  - given-names: "Pedro Augusto Prado"
+    family-names: "Mota"
+    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+  - given-names: "Ricardo V."
+    family-names: "Godoy"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "João Manoel Herrera"
+    family-names: "Pinheiro"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+  - given-names: "Marcelo"
+    family-names: "Becker"
+    affiliation: "São Carlos School of Engineering, University of São Paulo"
+identifiers:
+  - type: other
+    value: "arXiv:2606.22515"
+    description: "Preprint"
+preferred-citation:
+  type: article
+  title: "Biological Sex Determination in Cadavers Using Deep Learning Algorithms from Computed Tomography Images of Pelvis and Skull"
+  authors: *authors
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Preprint: arXiv:2606.22515"
+  url: "https://arxiv.org/abs/2606.22515"

@@ -1,0 +1,55 @@
+# Baseline hyperparameters — used by stages 2, 3 and 4.
+#
+# Those stages benchmark the architectures, the task formulation and the
+# augmentation policy, and they run BEFORE the tuner exists. They must therefore all train
+# under one fixed, documented configuration, so that a difference between two
+# configurations is a difference in the thing being compared and not in the
+# hyperparameters. Stage 5 then tunes on top of the winner, and stage 6 reads
+# stage 5's output instead of this file.
+#
+# Only parameters that a classification run actually applies are listed.
+# Ultralytics' ClassificationDataset reads imgsz, scale, fliplr, flipud, erasing,
+# auto_augment and hsv_h/s/v; the rotation, translation, shear, perspective, BGR,
+# mosaic, mixup, cutmix, copy-paste, close-mosaic and box/cls/dfl gain parameters
+# never reach a classifier's transform pipeline, so listing or tuning them would
+# change nothing.
+
+# --- optimisation -----------------------------------------------------------
+# 0.00125 is the value Ultralytics' own heuristic selects for AdamW on a 4-class
+# task (0.002 * 5 / (4 + nc)). It is used here as an explicit, documented default
+# rather than being reached through optimizer='auto', which would discard it
+# for any run longer than 10,000 iterations and switch to MuSGD at 0.01.
+#
+# Stage 5 searches below 0.003 (tune_cv.py).
+lr0: 0.00125
+lrf: 0.0199
+momentum: 0.9
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+
+# Pinned deliberately. Ultralytics forces warmup_bias_lr to 0.0 only on the
+# optimizer='auto' path (trainer.py:985). Naming the optimizer skips that line
+# and restores the 0.1 default, which would give bias parameters ~80x lr0 during
+# warmup.
+warmup_bias_lr: 0.0
+
+# --- augmentation applied by ClassificationDataset --------------------------
+scale: 0.5
+fliplr: 0.5
+
+# Left-right flipping is anatomically harmless here: skull and pelvis are
+# approximately bilaterally symmetric and sex is not lateralised. Up-down
+# flipping is not — it would invert the anterior projection that the whole pivot
+# selection exists to standardise.
+flipud: 0.0
+
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+
+# RandAugment is Ultralytics' classification default and the dominant online
+# augmentation. Mosaic and translation are detection augmentations that a
+# classifier never applies. Named explicitly so the paper describes what runs.
+auto_augment: randaugment
+erasing: 0.4

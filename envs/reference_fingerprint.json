@@ -1,0 +1,18 @@
+{
+  "gpu": "NVIDIA RTX A2000 12GB",
+  "driver": "580.178.04",
+  "python": "3.11.15",
+  "torch": "2.5.1+cu121",
+  "torch_cuda": "12.1",
+  "torch_cudnn": 90100,
+  "iml-torch_matches_lock": true,
+  "dataset_sha256": "c99d7ab25798b74d44ac636dd09e370198e43c5e6ec335ad860590719f395832",
+  "dataset_images": 3036,
+  "models_match_manifest": true,
+  "tensorflow": "2.21.0",
+  "tensorflow_cuda": "12.5.1",
+  "tensorflow_cudnn": "9",
+  "tensorflow_gpu_visible": true,
+  "iml-tf_python": "3.11.15",
+  "iml-tf_matches_lock": true
+}

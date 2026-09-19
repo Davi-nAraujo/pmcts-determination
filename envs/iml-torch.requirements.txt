@@ -1,0 +1,32 @@
+# iml-torch — stages 1 and 3-8, and the YOLO and ViT arms of stage 2.
+#
+# This file lists what the code imports, at the versions the pipeline was
+# verified with. It is the input to a lock, not the lock itself:
+# `envs/iml-torch.lock` is the exact `pip freeze` of an environment built from
+# this file, and `envs/setup_envs.sh` installs from the lock.
+#
+# torch comes from the PyTorch CUDA 12.1 wheel index, not from conda: the conda
+# `pytorch=2.5.1` build is a different binary.
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+
+# Pinned, and the pin is load-bearing: see docs/SETUP.md, "Ultralytics".
+ultralytics==8.4.32
+
+numpy==2.4.3
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+pillow==12.1.1
+pyyaml==6.0.3
+pydicom==3.0.2
+# ultralytics requires opencv-python and albumentations requires the headless
+# build. Both install the same `cv2` package, so their versions must match or the
+# module on disk is whichever wheel happened to install last.
+opencv-python==4.13.0.92
+opencv-python-headless==4.13.0.92
+grad-cam==1.5.7          # imported as pytorch_grad_cam; stage 8
+albumentations==2.0.8    # stage 3 offline augmentation
+timm==1.0.29             # stage 2, ViT-B/16

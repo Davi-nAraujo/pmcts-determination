@@ -1,0 +1,16 @@
+# iml-tf — the four Keras arms of stage 2 only
+# (VGG16, ResNet50, ConvNeXt-Tiny, EfficientNetV2-B0).
+#
+# Kept apart from iml-torch because TensorFlow and PyTorch pull incompatible
+# CUDA library wheels. `envs/iml-tf.lock` is the exact `pip freeze` of an
+# environment built from this file; `envs/setup_envs.sh` installs from the lock
+# and adds the activation hook that puts the CUDA wheels on the loader path.
+
+# [and-cuda] pulls the nvidia-* wheels. keras 3.15.1 arrives as a dependency and
+# is recorded in the lock, so the two cannot drift apart.
+tensorflow[and-cuda]==2.21.0
+
+# The only other import: protocol.dataset and protocol.metrics, which
+# train_keras.py shares with the torch environment, need numpy alone. Pinned to
+# the same version as iml-torch.
+numpy==2.4.3

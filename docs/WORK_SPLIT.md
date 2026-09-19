@@ -18,7 +18,7 @@ finished folds are reused, and the unit's `fingerprint.json` records every
 invocation that contributed to it.
 
 GPU-hour estimates are measured per epoch on the reference machine (RTX A2000
-12 GB) and are upper bounds: stage 2 stops early (patience 100), so most arms will
+12 GB) and are upper bounds: stages 2 and 3 stop early (patience 100), so most units will
 use fewer than 300 epochs.
 
 ## Stage 2 — architecture benchmark (7 units)
@@ -41,7 +41,8 @@ in mixed precision.
 ## Stage 3 — size × augmentation × task (18 units)
 
 `python code/3_model_size_and_augmentation/run_grid.py --scales <s> --conditions <c> --tasks <t>`
-— unit name `<s>_<c>_<t>`. 300 epochs, no early stopping.
+— unit name `<s>_<c>_<t>`. Up to 300 epochs, early stopping at patience 100,
+as in stage 2.
 
 | units | s / epoch (fold) | est. GPU-h each | count |
 |---|---:|---:|---:|

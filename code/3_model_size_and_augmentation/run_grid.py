@@ -111,7 +111,7 @@ def run_cell(scale: str, condition: str, task: str, args, folds) -> dict:
 
     config = runner.TrainConfig(
         model=SCALES[scale], epochs=args.epochs, batch=args.batch, imgsz=args.imgsz,
-        seed=args.seed, hyp=hyp_for(condition),
+        patience=args.patience, seed=args.seed, hyp=hyp_for(condition),
     )
     prepare = (augmenting_preparer(condition, args.n_aug, args.seed)
                if CONDITIONS[condition]["offline"] else None)
@@ -159,6 +159,8 @@ def main() -> int:
                         help="both tasks: the 3x3 grid twice, for Table 3")
     parser.add_argument("--n-aug", type=int, default=4, help="offline copies per image (4 = 5x)")
     parser.add_argument("--epochs", type=int, default=300)
+    parser.add_argument("--patience", type=int, default=100,
+                        help="early stopping, as in stage 2; 0 runs the full budget")
     parser.add_argument("--batch", type=int, default=32)
     parser.add_argument("--imgsz", type=int, default=224)
     parser.add_argument("--seed", type=int, default=paths.seed())

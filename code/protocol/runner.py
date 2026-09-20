@@ -336,24 +336,36 @@ def epoch_summary(results_csv: Path) -> dict:
     # the rate up from zero, so the recorded value is not schedule * lr0 and the
     # inversion reads far too low. A 2-epoch probe under warmup_epochs=3 looks
     # exactly like an optimizer override if this guard is missing.
-    lrf, warmup_epochs = None, None
+    #
+    # The schedule runs over the epoch budget that was *requested*, not over the
+    # epochs that were actually run: `_setup_scheduler` closes over `self.epochs`
+    # and early stopping cuts the trace short without rescaling it. Inverting
+    # with the length of the trace therefore divides by far too small a factor
+    # and overstates lr0 — by 21x on a 128/300 fold, which is exactly the shape
+    # of an optimizer override. The declared budget comes from args.yaml.
+    lrf, warmup_epochs, scheduled_epochs = None, None, None
     args_yaml = results_csv.parent / "args.yaml"
     if args_yaml.exists():
         with open(args_yaml, encoding="utf-8") as fh:
             written = yaml.safe_load(fh) or {}
         lrf = written.get("lrf")
         warmup_epochs = written.get("warmup_epochs")
+        scheduled_epochs = written.get("epochs")
     lrf = 0.0199 if lrf is None else float(lrf)
     warmup_epochs = 0.0 if warmup_epochs is None else float(warmup_epochs)
+    # Without args.yaml the budget is unknowable; assume the trace ran to the end,
+    # which is the only case where the two lengths agree.
+    scheduled_epochs = n if scheduled_epochs is None else int(scheduled_epochs)
 
     past_warmup = n > warmup_epochs + 1
     effective_lr0 = float("nan")
     if n > 1 and past_warmup and not np.isnan(lrs[-1]):
-        factor = (1 - (n - 1) / n) * (1 - lrf) + lrf
+        factor = max(1 - (n - 1) / scheduled_epochs, 0.0) * (1 - lrf) + lrf
         effective_lr0 = lrs[-1] / factor if factor else float("nan")
 
     return {
         "total_epochs": n,
+        "scheduled_epochs": scheduled_epochs,
         "lrf": lrf,
         "warmup_epochs": warmup_epochs,
         "lr0_recoverable": bool(past_warmup),

@@ -350,6 +350,56 @@ def test_declared_seeds_include_the_delivered_one():
     check(len(set(units.FINAL_SEEDS)) == 5, "five distinct final seeds are declared")
 
 
+# --- audit fields -------------------------------------------------------------
+
+def test_effective_lr0_survives_early_stopping():
+    """The recovered lr0 is the evidence that the named optimizer took effect, so it
+    must read the same whether or not early stopping cut the run short. Ultralytics
+    anneals over the requested budget; inverting with the length of the truncated
+    trace reports a rate an order of magnitude high — indistinguishable from the
+    silent override this field exists to detect."""
+    from protocol import runner
+
+    lr0, lrf, scheduled = 0.00125, 0.0199, 300
+    tmp = Path(tempfile.mkdtemp())
+    try:
+        for stopped_at in (300, 261, 128, 126):
+            (tmp / "args.yaml").write_text(
+                f"epochs: {scheduled}\nlrf: {lrf}\nwarmup_epochs: 3.0\nlr0: {lr0}\n",
+                encoding="utf-8")
+            rows = ["epoch,metrics/accuracy_top1,val/loss,lr/pg0"]
+            for epoch in range(1, stopped_at + 1):
+                anneal = max(1 - (epoch - 1) / scheduled, 0.0) * (1 - lrf) + lrf
+                rows.append(f"{epoch},0.9,0.3,{lr0 * anneal:.12g}")
+            (tmp / "results.csv").write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+            summary = runner.epoch_summary(tmp / "results.csv")
+            recovered = summary["effective_lr0"]
+            check(abs(recovered - lr0) / lr0 < 1e-6,
+                  f"stopped at {stopped_at}/{scheduled}: recovered lr0 {recovered:.6g}, configured {lr0}")
+            check(summary["scheduled_epochs"] == scheduled,
+                  f"budget recorded as {summary['scheduled_epochs']}, args.yaml says {scheduled}")
+    finally:
+        shutil.rmtree(tmp)
+
+
+def test_package_inventory_ignores_vendored_copies():
+    """setuptools bundles its own packaging, zipp and eight more under `_vendor`.
+    Importing it — or distutils — puts that tree on sys.path, and an inventory that
+    counts those copies invents an environment drift that never happened: units run
+    later in the same process would be flagged against a lock nothing changed."""
+    from protocol import fingerprint
+
+    before = fingerprint.installed()
+    import distutils  # noqa: F401 - routed to setuptools by the precedence hook
+    import setuptools  # noqa: F401
+    after = fingerprint.installed()
+
+    check(before == after,
+          "importing setuptools changed the inventory: "
+          f"{ {k: (before.get(k), after.get(k)) for k in set(before) ^ set(after) | {k for k in before if before.get(k) != after.get(k)}} }")
+
+
 # --- runner -----------------------------------------------------------------
 
 def main() -> int:

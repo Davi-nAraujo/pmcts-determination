@@ -94,14 +94,36 @@ def _normalise(name: str) -> str:
     return name.lower().replace("_", "-").replace(".", "-")
 
 
+def _is_vendored(dist) -> bool:
+    """True for a distribution that ships inside another package's `_vendor` tree.
+
+    setuptools bundles its own copies of packaging, zipp, tomli and seven more,
+    each with a full .dist-info. Importing setuptools — or distutils, which the
+    precedence hook routes to it — puts that tree on sys.path, and from then on
+    `metadata.distributions()` enumerates the bundled copies alongside the real
+    ones. They are not installed packages and comparing them with the lock
+    invents a drift that never happened: the run that imports setuptools first
+    reports ten extra packages and a downgraded `packaging`, purely because of
+    the order units happen to run in inside one process.
+    """
+    try:
+        location = getattr(dist, "_path", None)
+        return "_vendor" in Path(str(location)).parts if location else False
+    except (TypeError, ValueError):
+        return False
+
+
 def installed() -> dict[str, str]:
     from importlib import metadata
 
     found = {}
     for dist in metadata.distributions():
         name = dist.metadata["Name"]
-        if name:
-            found[_normalise(name)] = dist.version
+        if not name or _is_vendored(dist):
+            continue
+        # First occurrence wins: sys.path order decides which copy would actually
+        # be imported, so a later duplicate must not overwrite the real one.
+        found.setdefault(_normalise(name), dist.version)
     for tool in ("pip", "setuptools", "wheel"):
         found.pop(tool, None)
     return found

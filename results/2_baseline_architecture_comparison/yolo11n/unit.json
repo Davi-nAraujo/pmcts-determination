@@ -1,0 +1,405 @@
+{
+  "stage": "2_baseline_architecture_comparison",
+  "unit": "yolo11n",
+  "finished_utc": "2026-09-20T00:07:49+00:00",
+  "row": {
+    "arch": "yolo11n",
+    "predeclared": false,
+    "parameters": 1536228,
+    "folds_run": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "oof_case_macro_f1": 0.9303518921602322,
+    "oof_case_macro_f1_ci95": [
+      0.8863364298572244,
+      0.9662456375277515
+    ],
+    "oof_case_accuracy": 0.9478260869565217,
+    "oof_case_accuracy_ci95": [
+      0.9110322236493205,
+      0.9699059840947251
+    ],
+    "oof_correct": 218,
+    "oof_total": 230,
+    "oof_image_accuracy": 0.9320158102766798,
+    "oof_image_macro_f1": 0.91037569988325,
+    "per_class_recall": {
+      "Cranio_Feminino": 0.8333333333333334,
+      "Cranio_Masculino": 0.9651162790697675,
+      "Pelve_Feminina": 0.8666666666666667,
+      "Pelve_Masculina": 1.0
+    }
+  },
+  "detail": {
+    "training": {
+      "framework": "ultralytics",
+      "model": "yolo11n-cls.pt",
+      "pretrained": null,
+      "epochs": 300,
+      "batch": 64,
+      "imgsz": 224,
+      "optimizer": "AdamW",
+      "patience": 100,
+      "workers": 4,
+      "device": 0,
+      "weighted": true,
+      "seed": 42,
+      "hyp": {
+        "lr0": 0.00125,
+        "lrf": 0.0199,
+        "momentum": 0.9,
+        "weight_decay": 0.0005,
+        "warmup_epochs": 3.0,
+        "warmup_momentum": 0.8,
+        "warmup_bias_lr": 0.0,
+        "scale": 0.5,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "auto_augment": "randaugment",
+        "erasing": 0.4
+      }
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "best_top1": 0.95164,
+        "last_top1": 0.92456,
+        "best_minus_last": 0.027079999999999993,
+        "best_epoch": 187,
+        "total_epochs": 287,
+        "effective_lr0": 0.0012500000000000005,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 24,
+        "seconds": 1066.7,
+        "scheduled_epochs": 300
+      },
+      {
+        "fold": 2,
+        "best_top1": 0.85687,
+        "last_top1": 0.82398,
+        "best_minus_last": 0.032889999999999975,
+        "best_epoch": 150,
+        "total_epochs": 250,
+        "effective_lr0": 0.0012499986596396036,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 24,
+        "seconds": 927.0,
+        "scheduled_epochs": 300
+      },
+      {
+        "fold": 3,
+        "best_top1": 0.96162,
+        "last_top1": 0.93939,
+        "best_minus_last": 0.022230000000000083,
+        "best_epoch": 32,
+        "total_epochs": 132,
+        "effective_lr0": 0.0012500004370453633,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 23,
+        "seconds": 496.1,
+        "scheduled_epochs": 300
+      },
+      {
+        "fold": 4,
+        "best_top1": 0.89723,
+        "last_top1": 0.85968,
+        "best_minus_last": 0.03754999999999997,
+        "best_epoch": 28,
+        "total_epochs": 128,
+        "effective_lr0": 0.0012500004272839608,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 23,
+        "seconds": 484.0,
+        "scheduled_epochs": 300
+      },
+      {
+        "fold": 5,
+        "best_top1": 0.99394,
+        "last_top1": 0.96768,
+        "best_minus_last": 0.02626000000000006,
+        "best_epoch": 71,
+        "total_epochs": 171,
+        "effective_lr0": 0.0012499988754189066,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 23,
+        "seconds": 636.6,
+        "scheduled_epochs": 300
+      }
+    ],
+    "case_level": {
+      "per_class": {
+        "Cranio_Feminino": {
+          "precision": 0.8928571428571429,
+          "recall": 0.8333333333333334,
+          "f1": 0.8620689655172413,
+          "correct": 25,
+          "support": 30,
+          "recall_ci95": [
+            0.6643529481431982,
+            0.9266356575964831
+          ]
+        },
+        "Cranio_Masculino": {
+          "precision": 0.9431818181818182,
+          "recall": 0.9651162790697675,
+          "f1": 0.9540229885057472,
+          "correct": 83,
+          "support": 86,
+          "recall_ci95": [
+            0.9023896734174551,
+            0.9880664181926674
+          ]
+        },
+        "Pelve_Feminina": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286,
+          "correct": 26,
+          "support": 30,
+          "recall_ci95": [
+            0.7031831605558306,
+            0.9469043057578189
+          ]
+        },
+        "Pelve_Masculina": {
+          "precision": 0.9545454545454546,
+          "recall": 1.0,
+          "f1": 0.9767441860465117,
+          "correct": 84,
+          "support": 84,
+          "recall_ci95": [
+            0.9562667346678565,
+            0.9999999999999999
+          ]
+        }
+      },
+      "macro_precision": 0.9476461038961039,
+      "macro_recall": 0.9162790697674419,
+      "macro_f1": 0.9303518921602322,
+      "accuracy": 0.9478260869565217,
+      "correct": 218,
+      "total": 230,
+      "accuracy_ci95": [
+        0.9110322236493205,
+        0.9699059840947251
+      ],
+      "macro_f1_ci95": [
+        0.8863364298572244,
+        0.9662456375277515
+      ],
+      "confusion": [
+        [
+          25,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          83,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          26,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          84
+        ]
+      ],
+      "misclassified": [
+        {
+          "subject": "17F",
+          "true": "Cranio_Feminino",
+          "predicted": "Cranio_Masculino"
+        },
+        {
+          "subject": "2F",
+          "true": "Cranio_Feminino",
+          "predicted": "Cranio_Masculino"
+        },
+        {
+          "subject": "39F",
+          "true": "Cranio_Feminino",
+          "predicted": "Cranio_Masculino"
+        },
+        {
+          "subject": "8F",
+          "true": "Cranio_Feminino",
+          "predicted": "Cranio_Masculino"
+        },
+        {
+          "subject": "9F A",
+          "true": "Cranio_Feminino",
+          "predicted": "Cranio_Masculino"
+        },
+        {
+          "subject": "63M",
+          "true": "Cranio_Masculino",
+          "predicted": "Cranio_Feminino"
+        },
+        {
+          "subject": "69M",
+          "true": "Cranio_Masculino",
+          "predicted": "Cranio_Feminino"
+        },
+        {
+          "subject": "85M",
+          "true": "Cranio_Masculino",
+          "predicted": "Cranio_Feminino"
+        },
+        {
+          "subject": "20F",
+          "true": "Pelve_Feminina",
+          "predicted": "Pelve_Masculina"
+        },
+        {
+          "subject": "26F A",
+          "true": "Pelve_Feminina",
+          "predicted": "Pelve_Masculina"
+        },
+        {
+          "subject": "4F",
+          "true": "Pelve_Feminina",
+          "predicted": "Pelve_Masculina"
+        },
+        {
+          "subject": "9F A",
+          "true": "Pelve_Feminina",
+          "predicted": "Pelve_Masculina"
+        }
+      ]
+    },
+    "image_level": {
+      "per_class": {
+        "Cranio_Feminino": {
+          "precision": 0.8227848101265823,
+          "recall": 0.7878787878787878,
+          "f1": 0.804953560371517,
+          "correct": 260,
+          "support": 330,
+          "recall_ci95": [
+            0.740587314983249,
+            0.828544872257646
+          ]
+        },
+        "Cranio_Masculino": {
+          "precision": 0.9261186264308012,
+          "recall": 0.9408033826638478,
+          "f1": 0.9334032511798637,
+          "correct": 890,
+          "support": 946,
+          "recall_ci95": [
+            0.9239068592762374,
+            0.9541342793725647
+          ]
+        },
+        "Pelve_Feminina": {
+          "precision": 0.9896907216494846,
+          "recall": 0.8727272727272727,
+          "f1": 0.9275362318840581,
+          "correct": 288,
+          "support": 330,
+          "recall_ci95": [
+            0.8324304677163666,
+            0.9044459431323711
+          ]
+        },
+        "Pelve_Masculina": {
+          "precision": 0.9563409563409564,
+          "recall": 0.9956709956709957,
+          "f1": 0.975609756097561,
+          "correct": 920,
+          "support": 924,
+          "recall_ci95": [
+            0.9889221637644244,
+            0.9983153129772954
+          ]
+        }
+      },
+      "macro_precision": 0.9237337786369562,
+      "macro_recall": 0.899270109735226,
+      "macro_f1": 0.91037569988325,
+      "accuracy": 0.9320158102766798,
+      "correct": 2358,
+      "total": 2530,
+      "accuracy_ci95": [
+        0.9215377021415736,
+        0.9411839454941742
+      ],
+      "confusion": [
+        [
+          260,
+          70,
+          0,
+          0
+        ],
+        [
+          56,
+          890,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          288,
+          42
+        ],
+        [
+          0,
+          1,
+          3,
+          920
+        ]
+      ]
+    }
+  },
+  "corrections": [
+    {
+      "field": "detail.folds[].effective_lr0",
+      "reason": "inverted the annealed trace over the epochs run, not the 300-epoch budget the schedule was built over, so every early-stopped fold overstated lr0",
+      "method": "recomputed from the frozen run artifacts",
+      "recomputed_utc": "2026-09-20T20:36:42+00:00",
+      "by": "the runner.epoch_summary / fingerprint.installed fix"
+    }
+  ]
+}

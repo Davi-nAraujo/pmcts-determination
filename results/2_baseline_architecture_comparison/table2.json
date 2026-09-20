@@ -1,0 +1,160 @@
+{
+  "table": "Table 2",
+  "ranked_by": "out-of-fold case-level macro-F1",
+  "predeclared": "yolo26n",
+  "rows": [
+    {
+      "arch": "yolo26n",
+      "predeclared": true,
+      "parameters": 1536228,
+      "folds_run": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "oof_case_macro_f1": 0.9374938767512492,
+      "oof_case_macro_f1_ci95": [
+        0.8982407148189623,
+        0.969431854116159
+      ],
+      "oof_case_accuracy": 0.9521739130434783,
+      "oof_case_accuracy_ci95": [
+        0.9164029258574279,
+        0.9730880800200551
+      ],
+      "oof_correct": 219,
+      "oof_total": 230,
+      "oof_image_accuracy": 0.9347826086956522,
+      "oof_image_macro_f1": 0.9140401975058228,
+      "per_class_recall": {
+        "Cranio_Feminino": 0.8,
+        "Cranio_Masculino": 0.9418604651162791,
+        "Pelve_Feminina": 1.0,
+        "Pelve_Masculina": 1.0
+      }
+    },
+    {
+      "arch": "yolo11n",
+      "predeclared": false,
+      "parameters": 1536228,
+      "folds_run": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "oof_case_macro_f1": 0.9303518921602322,
+      "oof_case_macro_f1_ci95": [
+        0.8863364298572244,
+        0.9662456375277515
+      ],
+      "oof_case_accuracy": 0.9478260869565217,
+      "oof_case_accuracy_ci95": [
+        0.9110322236493205,
+        0.9699059840947251
+      ],
+      "oof_correct": 218,
+      "oof_total": 230,
+      "oof_image_accuracy": 0.9320158102766798,
+      "oof_image_macro_f1": 0.91037569988325,
+      "per_class_recall": {
+        "Cranio_Feminino": 0.8333333333333334,
+        "Cranio_Masculino": 0.9651162790697675,
+        "Pelve_Feminina": 0.8666666666666667,
+        "Pelve_Masculina": 1.0
+      }
+    },
+    {
+      "arch": "vitb16",
+      "predeclared": false,
+      "parameters": 85801732,
+      "folds_run": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "oof_case_macro_f1": 0.7502437635671328,
+      "oof_case_macro_f1_ci95": [
+        0.680227867395711,
+        0.8129613514316708
+      ],
+      "oof_case_accuracy": 0.8434782608695652,
+      "oof_case_accuracy_ci95": [
+        0.7909235080783337,
+        0.8847475444632158
+      ],
+      "oof_correct": 194,
+      "oof_total": 230,
+      "oof_image_accuracy": 0.8288537549407115,
+      "oof_image_macro_f1": 0.7370835476635647,
+      "per_class_recall": {
+        "Cranio_Feminino": 0.23333333333333334,
+        "Cranio_Masculino": 0.9418604651162791,
+        "Pelve_Feminina": 0.8333333333333334,
+        "Pelve_Masculina": 0.9642857142857143
+      }
+    }
+  ],
+  "paired_vs_predeclared": {
+    "yolo11n": {
+      "cases": 230,
+      "subjects": 117,
+      "macro_f1_a": 0.9303518921602322,
+      "macro_f1_b": 0.9374938767512492,
+      "macro_f1_difference": -0.007141984591017003,
+      "macro_f1_difference_ci95": [
+        -0.05096860062788962,
+        0.03363819302073592
+      ],
+      "p_bootstrap": 0.7586206896551724,
+      "accuracy_a": 0.9478260869565217,
+      "accuracy_b": 0.9521739130434783,
+      "a_right_b_wrong": 6,
+      "a_wrong_b_right": 7,
+      "p_mcnemar": 1.0,
+      "p_bootstrap_holm": 0.7586206896551724,
+      "p_mcnemar_holm": 1.0
+    },
+    "vitb16": {
+      "cases": 230,
+      "subjects": 117,
+      "macro_f1_a": 0.7502437635671328,
+      "macro_f1_b": 0.9374938767512492,
+      "macro_f1_difference": -0.18725011318411633,
+      "macro_f1_difference_ci95": [
+        -0.26072823298206266,
+        -0.11870490864949956
+      ],
+      "p_bootstrap": 0.0009995002498750624,
+      "accuracy_a": 0.8434782608695652,
+      "accuracy_b": 0.9521739130434783,
+      "a_right_b_wrong": 4,
+      "a_wrong_b_right": 29,
+      "p_mcnemar": 1.0928604751825333e-05,
+      "p_bootstrap_holm": 0.001999000499750125,
+      "p_mcnemar_holm": 2.1857209503650665e-05
+    }
+  },
+  "provenance": {
+    "missing": [
+      "convnext_tiny",
+      "efficientnetv2b0",
+      "resnet50",
+      "vgg16"
+    ],
+    "unexpected": [],
+    "issues": {},
+    "commits": [
+      "625295caa0e7c16a3158e8173b8d45825f41d665"
+    ],
+    "machines": [
+      "davi"
+    ],
+    "complete": false
+  }
+}

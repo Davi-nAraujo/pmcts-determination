@@ -1,0 +1,113 @@
+{
+  "arch": "vitb16",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 8,
+  "learning_rate": 0.0001,
+  "optimizer": "AdamW",
+  "weight_decay": 0.05,
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "vit_base_patch16_224.augreg2_in21k_ft_in1k.safetensors",
+  "normalisation": {
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "weighted": true,
+  "parameters": 85801732,
+  "epochs_declared": 300,
+  "epochs_run": 102,
+  "patience": 100,
+  "best_val_accuracy": 0.8545454545454545,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.5454545454545454,
+        "recall": 0.6545454545454545,
+        "f1": 0.5950413223140496,
+        "correct": 36,
+        "support": 55,
+        "recall_ci95": [
+          0.5225365801066263,
+          0.7663746663584595
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.88268156424581,
+        "recall": 0.8449197860962567,
+        "f1": 0.8633879781420765,
+        "correct": 158,
+        "support": 187,
+        "recall_ci95": [
+          0.7861517299421766,
+          0.8898015213405627
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 0.7647058823529411,
+        "recall": 0.9848484848484849,
+        "f1": 0.8609271523178808,
+        "correct": 65,
+        "support": 66,
+        "recall_ci95": [
+          0.9190388760177447,
+          0.9973204284655434
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.9939393939393939,
+        "recall": 0.8770053475935828,
+        "f1": 0.9318181818181818,
+        "correct": 164,
+        "support": 187,
+        "recall_ci95": [
+          0.8222047440538329,
+          0.9166278794412539
+        ]
+      }
+    },
+    "macro_precision": 0.7966953464981725,
+    "macro_recall": 0.8403297682709447,
+    "macro_f1": 0.8127936586480471,
+    "accuracy": 0.8545454545454545,
+    "correct": 423,
+    "total": 495,
+    "accuracy_ci95": [
+      0.8207558624723574,
+      0.8828743079063759
+    ]
+  },
+  "confusion": [
+    [
+      36,
+      19,
+      0,
+      0
+    ],
+    [
+      29,
+      158,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      65,
+      1
+    ],
+    [
+      1,
+      2,
+      20,
+      164
+    ]
+  ]
+}

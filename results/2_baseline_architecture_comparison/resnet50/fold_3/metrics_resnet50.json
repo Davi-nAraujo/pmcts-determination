@@ -1,0 +1,103 @@
+{
+  "arch": "resnet50",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 64,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "precision": "mixed_float16",
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5",
+  "preprocess_input": "resnet50",
+  "weighted": true,
+  "parameters": 24121476,
+  "epochs_declared": 300,
+  "epochs_run": 104,
+  "patience": 100,
+  "best_val_accuracy": 0.8969696760177612,
+  "final_val_accuracy": 0.8909090757369995,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.6885245901639344,
+        "recall": 0.6363636363636364,
+        "f1": 0.6614173228346456,
+        "correct": 42,
+        "support": 66,
+        "recall_ci95": [
+          0.5157941737921341,
+          0.7419318805937907
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.875,
+        "recall": 0.8983957219251337,
+        "f1": 0.8865435356200528,
+        "correct": 168,
+        "support": 187,
+        "recall_ci95": [
+          0.846766723039666,
+          0.9339854819303195
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 0.45454545454545453,
+        "f1": 0.625,
+        "correct": 30,
+        "support": 66,
+        "recall_ci95": [
+          0.340239312591756,
+          0.5738520026129358
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.8301886792452831,
+        "recall": 1.0,
+        "f1": 0.9072164948453608,
+        "correct": 176,
+        "support": 176,
+        "recall_ci95": [
+          0.9786389800802484,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.8484283173523044,
+    "macro_recall": 0.7473262032085561,
+    "macro_f1": 0.7700443383250147,
+    "accuracy": 0.8404040404040404,
+    "correct": 416,
+    "total": 495,
+    "accuracy_ci95": [
+      0.8055370323723524,
+      0.8700281169656338
+    ]
+  },
+  "confusion": [
+    [
+      42,
+      24,
+      0,
+      0
+    ],
+    [
+      19,
+      168,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      36
+    ],
+    [
+      0,
+      0,
+      0,
+      176
+    ]
+  ]
+}

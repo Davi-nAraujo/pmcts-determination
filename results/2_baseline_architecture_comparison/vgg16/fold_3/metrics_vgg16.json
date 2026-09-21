@@ -1,0 +1,103 @@
+{
+  "arch": "vgg16",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 32,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "precision": "mixed_float16",
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5",
+  "preprocess_input": "vgg16",
+  "weighted": true,
+  "parameters": 14981444,
+  "epochs_declared": 300,
+  "epochs_run": 104,
+  "patience": 100,
+  "best_val_accuracy": 0.9232323169708252,
+  "final_val_accuracy": 0.13333334028720856,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.9705882352941176,
+        "recall": 0.5,
+        "f1": 0.6599999999999999,
+        "correct": 33,
+        "support": 66,
+        "recall_ci95": [
+          0.3827348439948919,
+          0.6172651560051081
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.8493150684931506,
+        "recall": 0.9946524064171123,
+        "f1": 0.916256157635468,
+        "correct": 186,
+        "support": 187,
+        "recall_ci95": [
+          0.9703349034165901,
+          0.9990554181904389
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 0.5909090909090909,
+        "f1": 0.7428571428571429,
+        "correct": 39,
+        "support": 66,
+        "recall_ci95": [
+          0.4704897153828895,
+          0.7013276542077269
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.8669950738916257,
+        "recall": 1.0,
+        "f1": 0.9287598944591029,
+        "correct": 176,
+        "support": 176,
+        "recall_ci95": [
+          0.9786389800802484,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.9217245944197234,
+    "macro_recall": 0.7713903743315508,
+    "macro_f1": 0.8119682987379284,
+    "accuracy": 0.8767676767676768,
+    "correct": 434,
+    "total": 495,
+    "accuracy_ci95": [
+      0.8448750298565887,
+      0.902857316443319
+    ]
+  },
+  "confusion": [
+    [
+      33,
+      33,
+      0,
+      0
+    ],
+    [
+      1,
+      186,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      39,
+      27
+    ],
+    [
+      0,
+      0,
+      0,
+      176
+    ]
+  ]
+}

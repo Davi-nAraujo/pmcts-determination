@@ -1,0 +1,103 @@
+{
+  "arch": "resnet50",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 64,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "precision": "mixed_float16",
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5",
+  "preprocess_input": "resnet50",
+  "weighted": true,
+  "parameters": 24121476,
+  "epochs_declared": 300,
+  "epochs_run": 103,
+  "patience": 100,
+  "best_val_accuracy": 0.9090909361839294,
+  "final_val_accuracy": 0.903030276298523,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.675,
+        "recall": 0.4909090909090909,
+        "f1": 0.5684210526315789,
+        "correct": 27,
+        "support": 55,
+        "recall_ci95": [
+          0.36376560487101584,
+          0.6192396159251554
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.8613861386138614,
+        "recall": 0.93048128342246,
+        "f1": 0.8946015424164524,
+        "correct": 174,
+        "support": 187,
+        "recall_ci95": [
+          0.884705099830825,
+          0.9589264773515085
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 0.9811320754716981,
+        "recall": 0.7878787878787878,
+        "f1": 0.8739495798319327,
+        "correct": 52,
+        "support": 66,
+        "recall_ci95": [
+          0.6748670057937918,
+          0.8692213312431603
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.93,
+        "recall": 0.9946524064171123,
+        "f1": 0.9612403100775193,
+        "correct": 186,
+        "support": 187,
+        "recall_ci95": [
+          0.9703349034165901,
+          0.9990554181904389
+        ]
+      }
+    },
+    "macro_precision": 0.86187955352139,
+    "macro_recall": 0.8009803921568627,
+    "macro_f1": 0.8245531212393709,
+    "accuracy": 0.8868686868686869,
+    "correct": 439,
+    "total": 495,
+    "accuracy_ci95": [
+      0.8559333245640741,
+      0.9118454653363675
+    ]
+  },
+  "confusion": [
+    [
+      27,
+      28,
+      0,
+      0
+    ],
+    [
+      13,
+      174,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      52,
+      14
+    ],
+    [
+      0,
+      0,
+      1,
+      186
+    ]
+  ]
+}

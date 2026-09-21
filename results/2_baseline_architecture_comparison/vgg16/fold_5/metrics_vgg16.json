@@ -1,0 +1,103 @@
+{
+  "arch": "vgg16",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 32,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "precision": "mixed_float16",
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5",
+  "preprocess_input": "vgg16",
+  "weighted": true,
+  "parameters": 14981444,
+  "epochs_declared": 300,
+  "epochs_run": 160,
+  "patience": 100,
+  "best_val_accuracy": 0.9696969985961914,
+  "final_val_accuracy": 0.1111111119389534,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.86,
+        "recall": 0.7818181818181819,
+        "f1": 0.819047619047619,
+        "correct": 43,
+        "support": 55,
+        "recall_ci95": [
+          0.6562971335952182,
+          0.8705410217234678
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.9326424870466321,
+        "recall": 0.9625668449197861,
+        "f1": 0.9473684210526314,
+        "correct": 180,
+        "support": 187,
+        "recall_ci95": [
+          0.9247595762941604,
+          0.9817513731005206
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 0.9393939393939394,
+        "f1": 0.96875,
+        "correct": 62,
+        "support": 66,
+        "recall_ci95": [
+          0.8542688489926583,
+          0.9761817706953214
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.9789473684210527,
+        "recall": 0.9946524064171123,
+        "f1": 0.9867374005305041,
+        "correct": 186,
+        "support": 187,
+        "recall_ci95": [
+          0.9703349034165901,
+          0.9990554181904389
+        ]
+      }
+    },
+    "macro_precision": 0.9428974638669212,
+    "macro_recall": 0.9196078431372549,
+    "macro_f1": 0.9304758601576887,
+    "accuracy": 0.9515151515151515,
+    "correct": 471,
+    "total": 495,
+    "accuracy_ci95": [
+      0.9288710933184712,
+      0.967204935625386
+    ]
+  },
+  "confusion": [
+    [
+      43,
+      12,
+      0,
+      0
+    ],
+    [
+      7,
+      180,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      62,
+      4
+    ],
+    [
+      0,
+      1,
+      0,
+      186
+    ]
+  ]
+}

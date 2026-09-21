@@ -1,0 +1,103 @@
+{
+  "arch": "vgg16",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 32,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "precision": "mixed_float16",
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5",
+  "preprocess_input": "vgg16",
+  "weighted": true,
+  "parameters": 14981444,
+  "epochs_declared": 300,
+  "epochs_run": 132,
+  "patience": 100,
+  "best_val_accuracy": 0.9189723134040833,
+  "final_val_accuracy": 0.1304347813129425,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.6477272727272727,
+        "recall": 0.8636363636363636,
+        "f1": 0.7402597402597403,
+        "correct": 57,
+        "support": 66,
+        "recall_ci95": [
+          0.7607018517959349,
+          0.9265676265665311
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.9454545454545454,
+        "recall": 0.8342245989304813,
+        "f1": 0.8863636363636362,
+        "correct": 156,
+        "support": 187,
+        "recall_ci95": [
+          0.7743075324133393,
+          0.8806859281319506
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 0.8484848484848485,
+        "f1": 0.9180327868852458,
+        "correct": 56,
+        "support": 66,
+        "recall_ci95": [
+          0.7430687139857184,
+          0.9155645361116449
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.949238578680203,
+        "recall": 1.0,
+        "f1": 0.9739583333333333,
+        "correct": 187,
+        "support": 187,
+        "recall_ci95": [
+          0.9798702169757536,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.8856050992155053,
+    "macro_recall": 0.8865864527629234,
+    "macro_f1": 0.8796536242104889,
+    "accuracy": 0.9011857707509882,
+    "correct": 456,
+    "total": 506,
+    "accuracy_ci95": [
+      0.8720837779405548,
+      0.9242419828447557
+    ]
+  },
+  "confusion": [
+    [
+      57,
+      9,
+      0,
+      0
+    ],
+    [
+      31,
+      156,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      56,
+      10
+    ],
+    [
+      0,
+      0,
+      0,
+      187
+    ]
+  ]
+}

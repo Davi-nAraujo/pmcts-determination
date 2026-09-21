@@ -1,0 +1,103 @@
+{
+  "arch": "vgg16",
+  "task": "quaternary",
+  "seed": 42,
+  "batch": 32,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "precision": "mixed_float16",
+  "backbone": "fine-tuned end to end",
+  "pretrained_weights": "vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5",
+  "preprocess_input": "vgg16",
+  "weighted": true,
+  "parameters": 14981444,
+  "epochs_declared": 300,
+  "epochs_run": 101,
+  "patience": 100,
+  "best_val_accuracy": 0.3617021143436432,
+  "final_val_accuracy": 0.12765957415103912,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "correct": 0,
+        "support": 66,
+        "recall_ci95": [
+          0.0,
+          0.05500446725160935
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "correct": 0,
+        "support": 198,
+        "recall_ci95": [
+          0.0,
+          0.01903274647049964
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "correct": 0,
+        "support": 66,
+        "recall_ci95": [
+          0.0,
+          0.05500446725160935
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.3617021276595745,
+        "recall": 1.0,
+        "f1": 0.53125,
+        "correct": 187,
+        "support": 187,
+        "recall_ci95": [
+          0.9798702169757536,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.09042553191489362,
+    "macro_recall": 0.25,
+    "macro_f1": 0.1328125,
+    "accuracy": 0.3617021276595745,
+    "correct": 187,
+    "total": 517,
+    "accuracy_ci95": [
+      0.3214437544255822,
+      0.40400060332157167
+    ]
+  },
+  "confusion": [
+    [
+      0,
+      0,
+      0,
+      66
+    ],
+    [
+      0,
+      0,
+      0,
+      198
+    ],
+    [
+      0,
+      0,
+      0,
+      66
+    ],
+    [
+      0,
+      0,
+      0,
+      187
+    ]
+  ]
+}

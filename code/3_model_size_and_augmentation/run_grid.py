@@ -161,7 +161,7 @@ def main() -> int:
     parser.add_argument("--epochs", type=int, default=300)
     parser.add_argument("--patience", type=int, default=100,
                         help="early stopping, as in stage 2; 0 runs the full budget")
-    parser.add_argument("--batch", type=int, default=32)
+    parser.add_argument("--batch", type=int, default=64)
     parser.add_argument("--imgsz", type=int, default=224)
     parser.add_argument("--seed", type=int, default=paths.seed())
     parser.add_argument("--folds", type=int, nargs="+", default=None,

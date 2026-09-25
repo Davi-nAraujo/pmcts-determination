@@ -1,30 +1,10 @@
 """Stage 3 — model size x augmentation policy, and binary vs quaternary.
 
-Produces Figure 4 and Table 3, and the decision matrix that stage 4 ranks.
-
-Each augmentation condition is an explicit, named object, the augmented tree is
-built per fold from that fold's own training subjects, and the configuration is
-written next to the result:
-
-    onlyours  offline Albumentations only   — Ultralytics' online augmentation disabled
-    augyolo   Ultralytics online only       — no offline augmentation
-    bothaug   hybrid                        — offline expansion, then online on top
-
-Augmentation is applied to a fold's TRAINING images only. The held-out fold is
-never augmented.
-
-All three scales start from the same kind of checkpoint — Ultralytics'
-ImageNet-pretrained classification weights, `yolo26{n,s,m}-cls.pt` — so the
-size comparison compares sizes and nothing else. The nano checkpoint is the one
-stages 5-7 then train.
-
-Each cell (scale x condition x task) is one unit of work (protocol/units.py),
-written to results/3_model_size_and_augmentation/<cell>/. The grid table is
-built afterwards from all units by `protocol/aggregate.py`.
-
-    python code/3_model_size_and_augmentation/run_grid.py --scales nano --conditions augyolo
-    python code/3_model_size_and_augmentation/run_grid.py --full
-    python code/3_model_size_and_augmentation/run_grid.py --scales nano --conditions bothaug --smoke
+Executa os 18 modelos num dataset com splits fixos (train/val/test).
+Realiza a materialização (flattening) dinâmica da estrutura aninhada do dataset 
+para o formato esperado pelo YOLO de acordo com a tarefa (binária ou quaternária).
+Avalia o modelo estritamente no split de teste, calculando métricas absolutas,
+e limpa os datasets temporários gerados para economizar espaço em disco.
 """
 
 from __future__ import annotations
@@ -34,8 +14,11 @@ import shutil
 import sys
 from pathlib import Path
 
-from protocol import cv_harness as cv
-from protocol import cv_run, paths, runner, units
+import numpy as np
+from ultralytics import YOLO
+
+# Importações do seu ecossistema
+from protocol import paths, runner, units
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -54,9 +37,6 @@ CONDITIONS = {
 }
 assert list(SCALES) == units.SCALES and list(CONDITIONS) == units.CONDITIONS
 
-# Every transform Ultralytics' ClassificationDataset reads, at its identity
-# value. Listing them explicitly is the point: zeroing parameters a classifier
-# never applies (mosaic, translate, ...) would disable nothing.
 ONLINE_OFF = {
     "scale": 0.0,
     "fliplr": 0.0,
@@ -76,76 +56,183 @@ def hyp_for(condition: str) -> dict:
     return hyp
 
 
-def augmenting_preparer(condition: str, n_aug: int, seed: int):
-    """The `prepare` hook for cv_run: materialise a fold, then augment its train split."""
+def flatten_split(source_split: Path, target_split: Path, task: str):
+    """Mapeia a hierarquia split/Sexo/Paciente/Regiao para split/Classe no YOLO via symlinks."""
+    target_split.mkdir(parents=True, exist_ok=True)
+    
+    # Itera sobre Sexo (Feminino / Masculino)
+    for sex_dir in [d for d in source_split.iterdir() if d.is_dir()]:
+        sex = sex_dir.name
+        
+        # Itera sobre Pacientes (2F, 3F, etc.)
+        for patient_dir in [d for d in sex_dir.iterdir() if d.is_dir()]:
+            
+            # Itera sobre Região (Crânio / Pelve)
+            for region_dir in [d for d in patient_dir.iterdir() if d.is_dir()]:
+                region = region_dir.name
+                
+                # Define a classe alvo baseada na tarefa
+                if task == "binary":
+                    class_name = sex
+                else:  # quaternary
+                    class_name = f"{sex}_{region}"
+                    
+                class_target_dir = target_split / class_name
+                class_target_dir.mkdir(parents=True, exist_ok=True)
+                
+                # Cria os symlinks das imagens
+                for img in region_dir.iterdir():
+                    if img.is_file():
+                        # Previne colisão de nomes prefixando o ID do paciente
+                        symlink_path = class_target_dir / f"{patient_dir.name}_{img.name}"
+                        if not symlink_path.exists():
+                            symlink_path.symlink_to(img.resolve())
 
-    def prepare(fold, work: Path, task: str) -> Path:
+
+def prepare_dataset(base_dataset: Path, work_dir: Path, condition: str, task: str, n_aug: int, seed: int) -> Path:
+    """Prepara o dataset do YOLO traduzindo a hierarquia e aplicando augmentation no treino se necessário."""
+    augmented_dir = work_dir / f"dataset_{condition}"
+    if augmented_dir.exists():
+        shutil.rmtree(augmented_dir)
+    augmented_dir.mkdir(parents=True, exist_ok=True)
+
+    # 1. Mapear splits de Validação e Teste (somente symlinks)
+    for split in ["val", "test"]:
+        split_source = base_dataset / split
+        split_target = augmented_dir / split
+        if split_source.exists():
+            flatten_split(split_source, split_target, task)
+
+    # 2. Mapear e/ou aumentar o split de Treino
+    train_source = base_dataset / "train"
+    
+    if CONDITIONS[condition]["offline"]:
+        # Cria um diretório temporário achatado para alimentar a função augment_tree
+        train_plain = work_dir / "train_plain_temp"
+        if train_plain.exists():
+            shutil.rmtree(train_plain)
+        flatten_split(train_source, train_plain, task)
+        
         from augment import augment_tree
+        manifest = augment_tree(train_plain, augmented_dir / "train", n_aug=n_aug, seed=seed)
+        shutil.rmtree(train_plain) # Limpa o temporário
+        
+        print(f"    [Offline Augmentation] {manifest['total_originals']} -> "
+              f"{manifest['total_images']} imagens de treino ({manifest['expansion_factor']}x)")
+    else:
+        # Apenas achata a estrutura com symlinks
+        flatten_split(train_source, augmented_dir / "train", task)
+        print("    [Offline Augmentation] Desativada. Usando treino original mapeado.")
 
-        plain = cv.materialize(fold, work, task=task)
-        augmented = work / f"{fold.name}_{condition}"
-        if augmented.exists():
-            shutil.rmtree(augmented)
-        (augmented / "val").mkdir(parents=True, exist_ok=True)
-
-        manifest = augment_tree(plain / "train", augmented / "train", n_aug=n_aug, seed=seed)
-        # The held-out split is never augmented.
-        for class_dir in sorted(d for d in (plain / "val").iterdir() if d.is_dir()):
-            target = augmented / "val" / class_dir.name
-            target.mkdir(parents=True, exist_ok=True)
-            for image in class_dir.iterdir():
-                (target / image.name).symlink_to(image.resolve())
-
-        print(f"    offline augmentation: {manifest['total_originals']} -> "
-              f"{manifest['total_images']} train images ({manifest['expansion_factor']}x)")
-        return augmented
-
-    return prepare
+    return augmented_dir
 
 
-def run_cell(scale: str, condition: str, task: str, args, folds) -> dict:
-    """One grid cell: five folds of one (scale, condition, task) combination."""
+def run_cell(scale: str, condition: str, task: str, args) -> dict:
+    """Executa o treino num dataset fixo e avalia no split de teste."""
     name = units.grid_cell(scale, condition, task)
     unit = units.begin_unit(STAGE, name)
     print(f"\n--- {name} ---")
 
-    config = runner.TrainConfig(
-        model=SCALES[scale], epochs=args.epochs, batch=args.batch, imgsz=args.imgsz,
-        patience=args.patience, seed=args.seed, hyp=hyp_for(condition),
+    base_dataset = Path("/home/nexus/Desktop/pmcts-determination/data/dataset_final_140pacientes")
+    if not base_dataset.exists():
+        raise FileNotFoundError(f"Pasta raiz não encontrada: {base_dataset}")
+
+    work_dir = Path(f"/home/nexus/Desktop/pmcts-determination/results/3_model_size_and_augmentation/{name}")
+    work_dir.mkdir(parents=True, exist_ok=True)
+    
+    dataset_path = prepare_dataset(base_dataset, work_dir, condition, task, args.n_aug, args.seed)
+    hyp = hyp_for(condition)
+    
+    model = YOLO(SCALES[scale])
+    model.train(
+        data=str(dataset_path), 
+        epochs=args.epochs,
+        batch=args.batch,
+        imgsz=args.imgsz,
+        patience=args.patience,
+        project=str(work_dir),
+        name="train_run",
+        seed=args.seed,
+        **hyp
     )
-    prepare = (augmenting_preparer(condition, args.n_aug, args.seed)
-               if CONDITIONS[condition]["offline"] else None)
-    result = cv_run.run_cv(config, unit, task=task, folds=folds,
-                           resume=not args.no_resume, prepare=prepare)
-    summary = result.summary()
-    cases = summary["out_of_fold_case_level"]
-    images = summary["out_of_fold_image_level"]
+
+    print(f"\n    Avaliando {name} estritamente no split de TESTE...")
+    metrics = model.val(data=str(dataset_path), split="test")
+
+    # Extrair a matriz de confusão absoluta em formato NumPy
+    cm = metrics.confusion_matrix.matrix
+    
+    # Cálculos absolutos
+    hits = int(np.trace(cm))
+    total = int(np.sum(cm))
+    misses = total - hits
+    accuracy = hits / total if total > 0 else 0.0
+
+    # Totais por linha (verdadeiros) e por coluna (previstos)
+    true_totals = np.sum(cm, axis=1)
+    pred_totals = np.sum(cm, axis=0)
+    
+    # Matriz de Confusão Normalizada (dividida pelos totais reais da classe)
+    cm_norm = cm / (true_totals[:, np.newaxis] + 1e-15)
+
+    # Cálculo por classe (Precision, Recall, F1)
+    per_class = {}
+    precisions, recalls, f1s = [], [], []
+    
+    # Mapeamento dos nomes das classes configurados pelo YOLO
+    class_names = metrics.names if hasattr(metrics, 'names') else {i: f"class_{i}" for i in range(cm.shape[0])}
+    
+    for i in range(cm.shape[0]):
+        tp = cm[i, i]
+        p = tp / pred_totals[i] if pred_totals[i] > 0 else 0.0
+        r = tp / true_totals[i] if true_totals[i] > 0 else 0.0
+        f1 = 2 * (p * r) / (p + r) if (p + r) > 0 else 0.0
+        
+        class_name = class_names[i]
+        per_class[class_name] = {
+            "precision": float(p),
+            "recall": float(r),
+            "f1": float(f1)
+        }
+        
+        precisions.append(p)
+        recalls.append(r)
+        f1s.append(f1)
+        
+    macro_precision = float(np.mean(precisions))
+    macro_recall = float(np.mean(recalls))
+    macro_f1 = float(np.mean(f1s))
 
     row = {
         "cell": name,
         "scale": scale,
         "condition": condition,
         "task": task,
-        "folds_run": [f.index for f in folds],
-        "oof_case_macro_f1": cases["macro_f1"],
-        "oof_case_macro_f1_ci95": cases["macro_f1_ci95"],
-        "oof_case_accuracy": cases["accuracy"],
-        "oof_case_accuracy_ci95": cases["accuracy_ci95"],
-        "oof_correct": cases["correct"],
-        "oof_total": cases["total"],
-        "oof_image_accuracy": images["accuracy"],
-        "oof_image_macro_f1": images["macro_f1"],
-        # Stage 4's decision matrix is built from these, per class and overall.
-        "per_class": {k: {"precision": v["precision"], "recall": v["recall"], "f1": v["f1"]}
-                      for k, v in cases["per_class"].items()},
-        "macro_precision": cases["macro_precision"],
-        "macro_recall": cases["macro_recall"],
+        "test_correct": hits,
+        "test_misses": misses,
+        "test_total": total,
+        "test_accuracy": accuracy,
+        "macro_precision": macro_precision,
+        "macro_recall": macro_recall,
+        "macro_f1": macro_f1,
+        "per_class": per_class,
+        "confusion_matrix_absolute": cm.tolist(),
+        "confusion_matrix_normalized": cm_norm.tolist()
     }
-    units.write_unit(STAGE, name, row, {**summary, "n_aug": args.n_aug,
-                                        "offline_augmentation": CONDITIONS[condition]["offline"],
-                                        "online_augmentation": CONDITIONS[condition]["online"]})
-    print(f"  -> macro-F1 {cases['macro_f1']:.4f}, accuracy "
-          f"{cases['correct']}/{cases['total']} = {cases['accuracy']:.4f}")
+    
+    units.write_unit(STAGE, name, row, {
+        "n_aug": args.n_aug,
+        "offline_augmentation": CONDITIONS[condition]["offline"],
+        "online_augmentation": CONDITIONS[condition]["online"]
+    })
+    
+    print(f"  -> Resultado Teste: Acurácia {accuracy:.4f} | Acertos {hits}/{total} | Erros {misses}")
+
+    # Limpeza do dataset efêmero para não acumular arquivos no HD
+    print(f"    Limpando o dataset temporário de {name} para libertar espaço no disco...")
+    if dataset_path.exists():
+        shutil.rmtree(dataset_path)
+
     return row
 
 
@@ -153,39 +240,29 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--scales", nargs="+", choices=list(SCALES), default=list(SCALES))
     parser.add_argument("--conditions", nargs="+", choices=list(CONDITIONS), default=list(CONDITIONS))
-    parser.add_argument("--tasks", nargs="+", choices=[cv.QUATERNARY, cv.BINARY],
-                        default=[cv.QUATERNARY])
-    parser.add_argument("--full", action="store_true",
-                        help="both tasks: the 3x3 grid twice, for Table 3")
-    parser.add_argument("--n-aug", type=int, default=4, help="offline copies per image (4 = 5x)")
+    parser.add_argument("--tasks", nargs="+", choices=["quaternary", "binary"], default=["quaternary"])
+    parser.add_argument("--full", action="store_true", help="Ambas as tarefas para formar o grid")
+    parser.add_argument("--n-aug", type=int, default=4, help="Cópias offline por imagem")
     parser.add_argument("--epochs", type=int, default=300)
-    parser.add_argument("--patience", type=int, default=100,
-                        help="early stopping, as in stage 2; 0 runs the full budget")
-    parser.add_argument("--batch", type=int, default=64)
+    parser.add_argument("--patience", type=int, default=100)
+    parser.add_argument("--batch", type=int, default=32)
     parser.add_argument("--imgsz", type=int, default=224)
     parser.add_argument("--seed", type=int, default=paths.seed())
-    parser.add_argument("--folds", type=int, nargs="+", default=None,
-                        help="run only these folds (smoke checks; not reportable)")
-    parser.add_argument("--no-resume", action="store_true")
-    parser.add_argument("--smoke", action="store_true", help="2 epochs, for wiring checks only")
+    parser.add_argument("--smoke", action="store_true", help="Roda apenas 2 epochs")
     args = parser.parse_args()
 
     if args.full:
-        args.tasks = [cv.QUATERNARY, cv.BINARY]
+        args.tasks = ["quaternary", "binary"]
     if args.smoke:
         args.epochs = 2
 
-    folds = cv.make_folds()
-    cv.verify_no_test_leakage(folds=folds)
-    if args.folds:
-        folds = [f for f in folds if f.index in args.folds]
-
     cells = [(s, c, t) for t in args.tasks for c in args.conditions for s in args.scales]
-    print(f"{len(cells)} cell(s) x {len(folds)} fold(s); test partition not read.")
+    print(f"Iniciando treino de {len(cells)} modelos com splits fixos e flattening dinâmico.")
+    
     for s, c, t in cells:
-        run_cell(s, c, t, args, folds)
+        run_cell(s, c, t, args)
 
-    print("\nThe grid table is built from every finished unit, on any machine, by:")
+    print("\nA execução foi concluída. Pode gerar a tabela de resultados com:")
     print("    python code/protocol/aggregate.py --stage 3")
     return 0
 

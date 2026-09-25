@@ -1,0 +1,332 @@
+{
+  "stage": "3_model_size_and_augmentation",
+  "unit": "nano_augyolo_binary",
+  "finished_utc": "2026-09-23T03:06:06+00:00",
+  "row": {
+    "cell": "nano_augyolo_binary",
+    "scale": "nano",
+    "condition": "augyolo",
+    "task": "binary",
+    "folds_run": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "oof_case_macro_f1": 0.9478260869565218,
+    "oof_case_macro_f1_ci95": [
+      0.909779112953537,
+      0.9781389601748883
+    ],
+    "oof_case_accuracy": 0.9608695652173913,
+    "oof_case_accuracy_ci95": [
+      0.9273172985956949,
+      0.9792793035486628
+    ],
+    "oof_correct": 221,
+    "oof_total": 230,
+    "oof_image_accuracy": 0.9379446640316206,
+    "oof_image_macro_f1": 0.9183666171439352,
+    "per_class": {
+      "Feminino": {
+        "precision": 0.9636363636363636,
+        "recall": 0.8833333333333333,
+        "f1": 0.9217391304347826
+      },
+      "Masculino": {
+        "precision": 0.96,
+        "recall": 0.9882352941176471,
+        "f1": 0.9739130434782609
+      }
+    },
+    "macro_precision": 0.9618181818181818,
+    "macro_recall": 0.9357843137254902
+  },
+  "detail": {
+    "run_name": "nano_augyolo_binary",
+    "task": "binary",
+    "config": {
+      "model": "yolo26n-cls.pt",
+      "pretrained": null,
+      "epochs": 300,
+      "batch": 64,
+      "imgsz": 224,
+      "optimizer": "AdamW",
+      "patience": 100,
+      "workers": 4,
+      "device": 0,
+      "weighted": true,
+      "seed": 42,
+      "hyp": {
+        "lr0": 0.00125,
+        "lrf": 0.0199,
+        "momentum": 0.9,
+        "weight_decay": 0.0005,
+        "warmup_epochs": 3.0,
+        "warmup_momentum": 0.8,
+        "warmup_bias_lr": 0.0,
+        "scale": 0.5,
+        "fliplr": 0.5,
+        "flipud": 0.0,
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "auto_augment": "randaugment",
+        "erasing": 0.4
+      }
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "best_top1": 0.94391,
+        "last_top1": 0.91683,
+        "best_minus_last": 0.027079999999999993,
+        "best_epoch": 132,
+        "total_epochs": 232,
+        "effective_lr0": 0.001250001019064662,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 24,
+        "seconds": 916.2
+      },
+      {
+        "fold": 2,
+        "best_top1": 0.86654,
+        "last_top1": 0.81044,
+        "best_minus_last": 0.05609999999999993,
+        "best_epoch": 7,
+        "total_epochs": 107,
+        "effective_lr0": 0.0012500007648791947,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 24,
+        "seconds": 425.3
+      },
+      {
+        "fold": 3,
+        "best_top1": 0.97576,
+        "last_top1": 0.93131,
+        "best_minus_last": 0.04444999999999999,
+        "best_epoch": 72,
+        "total_epochs": 172,
+        "effective_lr0": 0.0012500005664528495,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 23,
+        "seconds": 685.6
+      },
+      {
+        "fold": 4,
+        "best_top1": 0.92095,
+        "last_top1": 0.87747,
+        "best_minus_last": 0.043480000000000074,
+        "best_epoch": 79,
+        "total_epochs": 179,
+        "effective_lr0": 0.00124999880518264,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 23,
+        "seconds": 717.3
+      },
+      {
+        "fold": 5,
+        "best_top1": 0.98788,
+        "last_top1": 0.9596,
+        "best_minus_last": 0.028279999999999972,
+        "best_epoch": 121,
+        "total_epochs": 221,
+        "effective_lr0": 0.0012499999999999998,
+        "optimizer_built": {
+          "optimizer": "AdamW",
+          "lr": 0.00125,
+          "momentum": 0.9
+        },
+        "nan_val_loss_epochs": [],
+        "val_subjects": 23,
+        "seconds": 872.5
+      }
+    ],
+    "fold_mean_best_epoch": {
+      "mean": 0.939008,
+      "sd_ddof1": 0.04832420170059718,
+      "ci95": [
+        0.8790151977816826,
+        0.9990008022183173
+      ]
+    },
+    "fold_mean_fixed_endpoint": {
+      "mean": 0.8991300000000001,
+      "sd_ddof1": 0.05775061687982214,
+      "ci95": [
+        0.8274346338163477,
+        0.9708253661836524
+      ]
+    },
+    "best_epoch_optimism_pp": 3.987799999999986,
+    "out_of_fold_case_level": {
+      "per_class": {
+        "Feminino": {
+          "precision": 0.9636363636363636,
+          "recall": 0.8833333333333333,
+          "f1": 0.9217391304347826,
+          "correct": 53,
+          "support": 60,
+          "recall_ci95": [
+            0.7782097940014187,
+            0.9423235259654995
+          ]
+        },
+        "Masculino": {
+          "precision": 0.96,
+          "recall": 0.9882352941176471,
+          "f1": 0.9739130434782609,
+          "correct": 168,
+          "support": 170,
+          "recall_ci95": [
+            0.9581244601805285,
+            0.9967678095638826
+          ]
+        }
+      },
+      "macro_precision": 0.9618181818181818,
+      "macro_recall": 0.9357843137254902,
+      "macro_f1": 0.9478260869565218,
+      "accuracy": 0.9608695652173913,
+      "correct": 221,
+      "total": 230,
+      "accuracy_ci95": [
+        0.9273172985956949,
+        0.9792793035486628
+      ],
+      "macro_f1_ci95": [
+        0.909779112953537,
+        0.9781389601748883
+      ],
+      "confusion": [
+        [
+          53,
+          7
+        ],
+        [
+          2,
+          168
+        ]
+      ],
+      "misclassified": [
+        {
+          "subject": "20F-Pelve",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "2F-Pelve",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "33F-Crânio",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "39F-Crânio",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "4F-Pelve",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "8F-Crânio",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "9F A-Pelve",
+          "true": "Feminino",
+          "predicted": "Masculino"
+        },
+        {
+          "subject": "45M-Crânio",
+          "true": "Masculino",
+          "predicted": "Feminino"
+        },
+        {
+          "subject": "85M-Crânio",
+          "true": "Masculino",
+          "predicted": "Feminino"
+        }
+      ]
+    },
+    "out_of_fold_image_level": {
+      "per_class": {
+        "Feminino": {
+          "precision": 0.8985736925515055,
+          "recall": 0.8590909090909091,
+          "f1": 0.8783888458559257,
+          "correct": 567,
+          "support": 660,
+          "recall_ci95": [
+            0.8304639281834383,
+            0.8835618273582453
+          ]
+        },
+        "Masculino": {
+          "precision": 0.9510268562401264,
+          "recall": 0.9657754010695188,
+          "f1": 0.9583443884319447,
+          "correct": 1806,
+          "support": 1870,
+          "recall_ci95": [
+            0.9565334672966059,
+            0.9731075439820422
+          ]
+        }
+      },
+      "macro_precision": 0.9248002743958159,
+      "macro_recall": 0.9124331550802139,
+      "macro_f1": 0.9183666171439352,
+      "accuracy": 0.9379446640316206,
+      "correct": 2373,
+      "total": 2530,
+      "accuracy_ci95": [
+        0.9278633831751641,
+        0.9466979943000497
+      ],
+      "confusion": [
+        [
+          567,
+          93
+        ],
+        [
+          64,
+          1806
+        ]
+      ]
+    },
+    "selection_metric": 0.9478260869565218,
+    "selection_metric_name": "out-of-fold case-level macro-F1",
+    "n_aug": 4,
+    "offline_augmentation": false,
+    "online_augmentation": true
+  }
+}

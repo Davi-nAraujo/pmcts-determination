@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "code": {
+        "commit": "ea9a88fd5abaf6c9239456226098927929f2d101",
+        "dirty": false
+      },
+      "machine": "tormena",
+      "seed": 42,
+      "python": "3.11.15",
+      "gpu": {
+        "name": "NVIDIA RTX A2000 12GB",
+        "driver": "580.178.04",
+        "memory_mib": 12282,
+        "count": 1
+      },
+      "framework": {
+        "name": "torch",
+        "version": "2.5.1+cu121",
+        "cuda": "12.1",
+        "cudnn": 90100,
+        "gpu_visible": true
+      },
+      "packages": {
+        "lock": "envs/iml-torch.lock",
+        "matches_lock": true,
+        "differs": {},
+        "not_in_lock": [],
+        "count": 73
+      },
+      "dataset": {
+        "images": 3036,
+        "sha256": "c99d7ab25798b74d44ac636dd09e370198e43c5e6ec335ad860590719f395832",
+        "matches_reference": true
+      },
+      "models": {
+        "manifest": "envs/models.sha256",
+        "files": 11,
+        "all_match": true,
+        "problems": {}
+      },
+      "started_utc": "2026-09-22T11:50:01+00:00"
+    }
+  ]
+}

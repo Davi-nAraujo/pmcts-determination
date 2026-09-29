@@ -1,0 +1,196 @@
+{
+  "model": "$IML_RESULTS/7_final_training_and_evaluation/seed_44/final_model/final.pt",
+  "split": "test",
+  "task": "quaternary",
+  "imgsz": 448,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.9032258064516129,
+        "recall": 0.7272727272727273,
+        "f1": 0.8057553956834532,
+        "correct": 56,
+        "support": 77,
+        "recall_ci95": [
+          0.6187889696433608,
+          0.8141564445988116
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.8900523560209425,
+        "recall": 0.9659090909090909,
+        "f1": 0.9264305177111717,
+        "correct": 170,
+        "support": 176,
+        "recall_ci95": [
+          0.9276294403358444,
+          0.9842841547389326
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 0.9864864864864865,
+        "recall": 0.948051948051948,
+        "f1": 0.9668874172185431,
+        "correct": 73,
+        "support": 77,
+        "recall_ci95": [
+          0.8739053481109362,
+          0.9796156113950607
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 0.9776536312849162,
+        "recall": 0.9943181818181818,
+        "f1": 0.9859154929577464,
+        "correct": 175,
+        "support": 176,
+        "recall_ci95": [
+          0.9685217422829119,
+          0.9989963402964243
+        ]
+      }
+    },
+    "macro_precision": 0.9393545700609895,
+    "macro_recall": 0.908887987012987,
+    "macro_f1": 0.9212472058927287,
+    "accuracy": 0.9367588932806324,
+    "correct": 474,
+    "total": 506,
+    "accuracy_ci95": [
+      0.912085502425891,
+      0.9548504243403831
+    ],
+    "confusion": [
+      [
+        56,
+        21,
+        0,
+        0
+      ],
+      [
+        6,
+        170,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        73,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        175
+      ]
+    ]
+  },
+  "case_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 1.0,
+        "recall": 0.7142857142857143,
+        "f1": 0.8333333333333333,
+        "correct": 5,
+        "support": 7,
+        "recall_ci95": [
+          0.35892909014821267,
+          0.9177828342909844
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353,
+        "correct": 16,
+        "support": 16,
+        "recall_ci95": [
+          0.8063865817272802,
+          1.0
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "correct": 7,
+        "support": 7,
+        "recall_ci95": [
+          0.6456611570247934,
+          1.0
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "correct": 16,
+        "support": 16,
+        "recall_ci95": [
+          0.8063865817272802,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.9722222222222222,
+    "macro_recall": 0.9285714285714286,
+    "macro_f1": 0.9436274509803921,
+    "accuracy": 0.9565217391304348,
+    "correct": 44,
+    "total": 46,
+    "accuracy_ci95": [
+      0.8546747708094659,
+      0.9879948064111691
+    ],
+    "macro_f1_ci95": [
+      0.8486842105263158,
+      1.0
+    ],
+    "confusion": [
+      [
+        5,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "misclassified": [
+      {
+        "subject": "21F",
+        "true": "Cranio_Feminino",
+        "predicted": "Cranio_Masculino"
+      },
+      {
+        "subject": "6F",
+        "true": "Cranio_Feminino",
+        "predicted": "Cranio_Masculino"
+      }
+    ]
+  },
+  "class_names": [
+    "Cranio_Feminino",
+    "Cranio_Masculino",
+    "Pelve_Feminina",
+    "Pelve_Masculina"
+  ]
+}

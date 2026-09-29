@@ -1,0 +1,56 @@
+{
+  "seed": 46,
+  "delivered": false,
+  "task": "quaternary",
+  "config": {
+    "model": "yolo26n-cls.pt",
+    "pretrained": null,
+    "epochs": 100,
+    "batch": 64,
+    "imgsz": 448,
+    "optimizer": "AdamW",
+    "patience": 0,
+    "workers": 4,
+    "device": 0,
+    "weighted": true,
+    "seed": 46,
+    "hyp": {
+      "auto_augment": "randaugment",
+      "erasing": 0.2437,
+      "fliplr": 0.84977,
+      "flipud": 0.0,
+      "hsv_h": 0.02949,
+      "hsv_s": 0.54153,
+      "hsv_v": 0.43265,
+      "lr0": 0.00282,
+      "lrf": 0.02065,
+      "momentum": 0.80767,
+      "scale": 0.46541,
+      "warmup_bias_lr": 0.0,
+      "warmup_epochs": 2.84925,
+      "warmup_momentum": 0.91352,
+      "weight_decay": 0.00052
+    }
+  },
+  "hyperparameters": "results/5_hyperparameter_optimization/TUNED_HP_partial_71of100.yaml",
+  "pool": {
+    "subjects": 117,
+    "per_class": {
+      "Cranio_Feminino": 330,
+      "Cranio_Masculino": 946,
+      "Pelve_Feminina": 330,
+      "Pelve_Masculina": 924
+    },
+    "images": 2530
+  },
+  "epochs_declared": 100,
+  "epochs_run": 100,
+  "weights_taken": "last.pt",
+  "optimizer_built": {
+    "optimizer": "AdamW",
+    "lr": 0.00282,
+    "momentum": 0.80767
+  },
+  "effective_lr0": 0.0028200009854320285,
+  "note": "val/ mirrors train/ because Ultralytics requires it; its metric is unused."
+}

@@ -1,0 +1,27 @@
+# Tuned hyperparameters — PARTIAL stage 5 output (search stopped at 71 of 100 iterations).
+# Written 2026-09-27 from ga_search/search_trace.json by the same rule tune_cv.py applies
+# at the end of a search: the candidate with the highest pooled out-of-fold case-level
+# macro-F1, merged with the fixed parameters. The unfinished cand_071 is not in the trace.
+#
+# Objective : pooled out-of-fold case-level macro-F1 = 0.9254
+# Found at  : iteration 56 of 71 (evolved)
+# Baseline  : 0.8924 (iteration 0)
+# Scored on : folds [1, 2, 3, 4, 5] of the 117-subject pool
+# Budget    : 30 epochs per fold, imgsz 448, batch 64
+#
+# Always used with a named optimizer (AdamW).
+auto_augment: randaugment
+erasing: 0.2437
+fliplr: 0.84977
+flipud: 0.0
+hsv_h: 0.02949
+hsv_s: 0.54153
+hsv_v: 0.43265
+lr0: 0.00282
+lrf: 0.02065
+momentum: 0.80767
+scale: 0.46541
+warmup_bias_lr: 0.0
+warmup_epochs: 2.84925
+warmup_momentum: 0.91352
+weight_decay: 0.00052

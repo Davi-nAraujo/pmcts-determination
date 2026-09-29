@@ -1,0 +1,191 @@
+{
+  "model": "$IML_RESULTS/7_final_training_and_evaluation/seed_46/final_model/final.pt",
+  "split": "test",
+  "task": "quaternary",
+  "imgsz": 448,
+  "image_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 0.8904109589041096,
+        "recall": 0.8441558441558441,
+        "f1": 0.8666666666666666,
+        "correct": 65,
+        "support": 77,
+        "recall_ci95": [
+          0.7470608794364706,
+          0.9085421764159618
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9545454545454546,
+        "f1": 0.9438202247191012,
+        "correct": 168,
+        "support": 176,
+        "recall_ci95": [
+          0.9128812984745193,
+          0.9767905015984338
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "correct": 77,
+        "support": 77,
+        "recall_ci95": [
+          0.9524799113327793,
+          1.0
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "correct": 176,
+        "support": 176,
+        "recall_ci95": [
+          0.9786389800802484,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.9559360730593607,
+    "macro_recall": 0.9496753246753247,
+    "macro_f1": 0.952621722846442,
+    "accuracy": 0.9604743083003953,
+    "correct": 486,
+    "total": 506,
+    "accuracy_ci95": [
+      0.9397394490820133,
+      0.9742699216715697
+    ],
+    "confusion": [
+      [
+        65,
+        12,
+        0,
+        0
+      ],
+      [
+        8,
+        168,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        77,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        176
+      ]
+    ]
+  },
+  "case_level": {
+    "per_class": {
+      "Cranio_Feminino": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923,
+        "correct": 6,
+        "support": 7,
+        "recall_ci95": [
+          0.48686549668097007,
+          0.9743210440510253
+        ]
+      },
+      "Cranio_Masculino": {
+        "precision": 0.9411764705882353,
+        "recall": 1.0,
+        "f1": 0.9696969696969697,
+        "correct": 16,
+        "support": 16,
+        "recall_ci95": [
+          0.8063865817272802,
+          1.0
+        ]
+      },
+      "Pelve_Feminina": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "correct": 7,
+        "support": 7,
+        "recall_ci95": [
+          0.6456611570247934,
+          1.0
+        ]
+      },
+      "Pelve_Masculina": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "correct": 16,
+        "support": 16,
+        "recall_ci95": [
+          0.8063865817272802,
+          1.0
+        ]
+      }
+    },
+    "macro_precision": 0.9852941176470589,
+    "macro_recall": 0.9642857142857143,
+    "macro_f1": 0.9731934731934732,
+    "accuracy": 0.9782608695652174,
+    "correct": 45,
+    "total": 46,
+    "accuracy_ci95": [
+      0.8866444550566697,
+      0.9961522448887572
+    ],
+    "macro_f1_ci95": [
+      0.8963963963963963,
+      1.0
+    ],
+    "confusion": [
+      [
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "misclassified": [
+      {
+        "subject": "36F",
+        "true": "Cranio_Feminino",
+        "predicted": "Cranio_Masculino"
+      }
+    ]
+  },
+  "class_names": [
+    "Cranio_Feminino",
+    "Cranio_Masculino",
+    "Pelve_Feminina",
+    "Pelve_Masculina"
+  ]
+}

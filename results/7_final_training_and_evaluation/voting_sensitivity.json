@@ -1,0 +1,56 @@
+{
+  "source": "$IML_RESULTS/6_kfold_cross_validation/eq2/oof_predictions.npz",
+  "trials": 200,
+  "seed": 42,
+  "measured_on": "out-of-fold pool cases",
+  "rows": [
+    {
+      "K": 1,
+      "mean_accuracy": 0.9192391304347827,
+      "sd": 0.010226208199406405,
+      "cases_used": 230,
+      "cases_with_exactly_K": 0,
+      "sampling_degenerate": false
+    },
+    {
+      "K": 3,
+      "mean_accuracy": 0.9295217391304349,
+      "sd": 0.007481171725684823,
+      "cases_used": 230,
+      "cases_with_exactly_K": 0,
+      "sampling_degenerate": false
+    },
+    {
+      "K": 5,
+      "mean_accuracy": 0.9336956521739129,
+      "sd": 0.006874516652539963,
+      "cases_used": 230,
+      "cases_with_exactly_K": 0,
+      "sampling_degenerate": false
+    },
+    {
+      "K": 7,
+      "mean_accuracy": 0.9360652173913044,
+      "sd": 0.005060594538542613,
+      "cases_used": 230,
+      "cases_with_exactly_K": 0,
+      "sampling_degenerate": false
+    },
+    {
+      "K": 9,
+      "mean_accuracy": 0.9382391304347826,
+      "sd": 0.0036545218583303087,
+      "cases_used": 230,
+      "cases_with_exactly_K": 0,
+      "sampling_degenerate": false
+    },
+    {
+      "K": 11,
+      "mean_accuracy": 0.9391304347826087,
+      "sd": 0.0,
+      "cases_used": 230,
+      "cases_with_exactly_K": 230,
+      "sampling_degenerate": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "optimizer_built": {
+    "optimizer": "AdamW",
+    "lr": 0.00282,
+    "momentum": 0.80767
+  },
+  "seconds": 744.2
+}

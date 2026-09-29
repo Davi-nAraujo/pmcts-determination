@@ -1,0 +1,65 @@
+{
+  "stage": "7_final_training_and_evaluation",
+  "unit": "seed_45",
+  "finished_utc": "2026-09-29T00:37:29+00:00",
+  "row": {
+    "seed": 45,
+    "delivered": false,
+    "test_case_macro_f1": 0.9195804195804196,
+    "test_case_macro_f1_ci95": [
+      0.8083333333333333,
+      1.0
+    ],
+    "test_case_accuracy": 0.9347826086956522,
+    "test_case_accuracy_ci95": [
+      0.8249699089621865,
+      0.9775725455336564
+    ],
+    "test_correct": 43,
+    "test_total": 46,
+    "test_image_accuracy": 0.9367588932806324,
+    "test_image_macro_f1": 0.92504952878224,
+    "per_class_recall": {
+      "Cranio_Feminino": {
+        "correct": 5,
+        "support": 7,
+        "recall": 0.7142857142857143,
+        "ci95": [
+          0.35892909014821267,
+          0.9177828342909844
+        ]
+      },
+      "Cranio_Masculino": {
+        "correct": 15,
+        "support": 16,
+        "recall": 0.9375,
+        "ci95": [
+          0.7167073163197013,
+          0.9888809426916687
+        ]
+      },
+      "Pelve_Feminina": {
+        "correct": 7,
+        "support": 7,
+        "recall": 1.0,
+        "ci95": [
+          0.6456611570247934,
+          1.0
+        ]
+      },
+      "Pelve_Masculina": {
+        "correct": 16,
+        "support": 16,
+        "recall": 1.0,
+        "ci95": [
+          0.8063865817272802,
+          1.0
+        ]
+      }
+    }
+  },
+  "detail": {
+    "final_train": "final_train.json",
+    "test_eval": "test_eval/metrics.json"
+  }
+}

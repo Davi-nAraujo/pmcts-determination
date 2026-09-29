@@ -1,0 +1,5599 @@
+{
+  "generated_utc": "2026-09-29T00:38:22+00:00",
+  "script": "gradcam.py",
+  "argv": [
+    "--input",
+    "$IML_WORK/gradcam_test_quaternary"
+  ],
+  "model": "$IML_RESULTS/7_final_training_and_evaluation/seed_42/final_model/final.pt",
+  "imgsz": 448,
+  "preprocess": "classify_transforms(size=448) = Resize(shortest->448, BILINEAR) + CenterCrop(448) + ToTensor + Normalize(mean=0, std=1)",
+  "target_signal": "pre-softmax logits (Classify head tuple element -1)",
+  "style": "paper",
+  "rendering": "show_cam_on_image: COLORMAP_JET blended 50/50 over the image",
+  "method": "gradcam",
+  "layers": [
+    -2
+  ],
+  "cam_grid": {
+    "-2": "14x14"
+  },
+  "aug_smooth": false,
+  "render_px": "native",
+  "dpi": null,
+  "cmap": "jet",
+  "class_names": {
+    "0": "Cranio_Feminino",
+    "1": "Cranio_Masculino",
+    "2": "Pelve_Feminina",
+    "3": "Pelve_Masculina"
+  },
+  "images": [
+    {
+      "image": "Cranio_Feminino/10F_65688230.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688230.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999868869781494
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688241.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688241.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999951124191284
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688252.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688252.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999908208847046
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688263.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688263.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688274.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688274.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999991655349731
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688285.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688285.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999945163726807
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688296.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688296.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688307.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688307.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999362230300903
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688318.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688318.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9982787370681763
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688329.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688329.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999803304672241
+    },
+    {
+      "image": "Cranio_Feminino/10F_65688340.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/10F_65688340.png",
+      "source_px": [
+        499,
+        539
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9699544906616211
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475203.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475203.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9908087253570557
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475214.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475214.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9212929606437683
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475225.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475225.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9820513725280762
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475236.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475236.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9842616319656372
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475247.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475247.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9762580990791321
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475258.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475258.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9998980760574341
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475269.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475269.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9991300702095032
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475280.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475280.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9463371634483337
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475291.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475291.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9897149205207825
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475302.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475302.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9983009696006775
+    },
+    {
+      "image": "Cranio_Feminino/21F_35475313.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/21F_35475313.png",
+      "source_px": [
+        468,
+        517
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.916860818862915
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391642.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391642.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391653.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391653.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391664.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391664.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391675.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391675.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391686.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391686.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999990463256836
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391697.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391697.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999966621398926
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391708.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391708.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999920129776001
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391719.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391719.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999023675918579
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391730.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391730.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999047517776489
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391741.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391741.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9998989105224609
+    },
+    {
+      "image": "Cranio_Feminino/29F_75391752.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/29F_75391752.png",
+      "source_px": [
+        492,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999816417694092
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834097.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834097.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999277591705322
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834108.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834108.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999842643737793
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834119.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834119.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999971389770508
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834130.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834130.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834141.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834141.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834152.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834152.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999991655349731
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834163.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834163.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999470710754395
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834174.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834174.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999260902404785
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834185.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834185.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999483823776245
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834196.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834196.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9985018968582153
+    },
+    {
+      "image": "Cranio_Feminino/34F_24834207.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/34F_24834207.png",
+      "source_px": [
+        447,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9982120990753174
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716700.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716700.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.953662633895874
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716711.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716711.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.8831321001052856
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716722.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716722.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9916037917137146
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716733.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716733.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9983610510826111
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716744.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716744.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.8903383612632751
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716755.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716755.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9319893717765808
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716766.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716766.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.8776794075965881
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716777.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716777.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.520527720451355
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716788.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716788.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.7012614011764526
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716799.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716799.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9197098016738892
+    },
+    {
+      "image": "Cranio_Feminino/36F_35716810.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/36F_35716810.png",
+      "source_px": [
+        398,
+        512
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.8586084246635437
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842567.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842567.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999884366989136
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842578.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842578.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842589.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842589.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842600.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842600.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999837875366211
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842611.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842611.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999995231628418
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842622.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842622.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999927282333374
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842633.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842633.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999959468841553
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842644.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842644.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999901056289673
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842655.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842655.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999512434005737
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842666.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842666.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999982118606567
+    },
+    {
+      "image": "Cranio_Feminino/37F_66842677.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/37F_66842677.png",
+      "source_px": [
+        512,
+        463
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9999747276306152
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071612.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071612.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.8634335994720459
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071623.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071623.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.6432313919067383
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071634.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071634.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9158560037612915
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071645.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071645.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9973675608634949
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071656.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071656.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9217911958694458
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071667.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071667.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9415143132209778
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071678.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071678.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.99623703956604
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071689.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071689.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999253749847412
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071700.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071700.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9963202476501465
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071711.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071711.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9942048192024231
+    },
+    {
+      "image": "Cranio_Feminino/6F_23071722.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Feminino/6F_23071722.png",
+      "source_px": [
+        512,
+        507
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9481298327445984
+    },
+    {
+      "image": "Cranio_Masculino/102M_51054940.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51054940.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999997615814209
+    },
+    {
+      "image": "Cranio_Masculino/102M_51054951.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51054951.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999862909317017
+    },
+    {
+      "image": "Cranio_Masculino/102M_51054962.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51054962.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999507665634155
+    },
+    {
+      "image": "Cranio_Masculino/102M_51054973.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51054973.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51054984.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51054984.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51054995.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51054995.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51055006.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51055006.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51055017.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51055017.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51055028.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51055028.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51055039.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51055039.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/102M_51055050.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/102M_51055050.png",
+      "source_px": [
+        453,
+        517
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609075.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609075.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999996423721313
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609086.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609086.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999974966049194
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609097.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609097.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999970197677612
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609108.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609108.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999985694885254
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609119.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609119.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609130.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609130.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609141.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609141.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999986886978149
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609152.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609152.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609163.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609163.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609174.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609174.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999946355819702
+    },
+    {
+      "image": "Cranio_Masculino/103M_59609185.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/103M_59609185.png",
+      "source_px": [
+        553,
+        606
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999159574508667
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967727.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967727.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9998481273651123
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967738.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967738.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9990715980529785
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967749.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967749.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9996488094329834
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967760.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967760.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.999991774559021
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967771.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967771.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999805688858032
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967782.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967782.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999990463256836
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967793.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967793.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999992847442627
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967804.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967804.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967815.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967815.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999955892562866
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967826.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967826.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9989776611328125
+    },
+    {
+      "image": "Cranio_Masculino/21M_29967837.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/21M_29967837.png",
+      "source_px": [
+        504,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9875146150588989
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675125.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675125.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675136.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675136.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675147.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675147.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675158.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675158.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675169.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675169.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675180.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675180.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675191.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675191.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675202.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675202.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675213.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675213.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675224.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675224.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/25M_50675235.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/25M_50675235.png",
+      "source_px": [
+        505,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465438.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465438.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999934434890747
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465449.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465449.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999972581863403
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465460.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465460.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465471.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465471.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465482.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465482.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465493.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465493.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465504.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465504.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465515.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465515.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465526.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465526.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999997615814209
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465537.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465537.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/28M_63465548.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/28M_63465548.png",
+      "source_px": [
+        637,
+        603
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999997615814209
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577102.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577102.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999755620956421
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577113.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577113.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999923706054688
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577124.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577124.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999945163726807
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577135.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577135.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999920129776001
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577146.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577146.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999886751174927
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577157.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577157.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999539852142334
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577168.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577168.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999809265136719
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577179.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577179.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999567270278931
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577190.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577190.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999819993972778
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577201.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577201.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999827146530151
+    },
+    {
+      "image": "Cranio_Masculino/36M_76577212.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/36M_76577212.png",
+      "source_px": [
+        497,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999979734420776
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621666.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621666.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999978542327881
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621677.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621677.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621688.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621688.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999911785125732
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621699.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621699.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999949932098389
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621710.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621710.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999992847442627
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621721.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621721.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621732.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621732.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621743.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621743.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621754.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621754.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621765.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621765.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999881982803345
+    },
+    {
+      "image": "Cranio_Masculino/46M_57621776.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/46M_57621776.png",
+      "source_px": [
+        642,
+        730
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999990463256836
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401397.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401397.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401408.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401408.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401419.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401419.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401430.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401430.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401441.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401441.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401452.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401452.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401463.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401463.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401474.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401474.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401485.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401485.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401496.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401496.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/47M_61401507.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/47M_61401507.png",
+      "source_px": [
+        500,
+        618
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182805.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182805.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182816.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182816.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182827.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182827.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182838.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182838.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182849.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182849.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182860.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182860.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182871.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182871.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182882.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182882.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182893.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182893.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182904.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182904.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/4M_71182915.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/4M_71182915.png",
+      "source_px": [
+        516,
+        475
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089523.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089523.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9702558517456055
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089534.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089534.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.8546451330184937
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089545.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089545.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.6018093824386597
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089556.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089556.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9552270174026489
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089567.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089567.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9735276103019714
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089578.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089578.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9871721863746643
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089589.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089589.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.7218794822692871
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089600.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089600.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.6314089894294739
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089611.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089611.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.6475050449371338
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089622.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089622.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9953721165657043
+    },
+    {
+      "image": "Cranio_Masculino/65M_52089633.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/65M_52089633.png",
+      "source_px": [
+        507,
+        577
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.5047391057014465
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379089.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379089.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.8396903872489929
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379100.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379100.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.7787486910820007
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379111.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379111.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 0,
+      "pred_label": "Cranio_Feminino",
+      "confidence": 0.9135189652442932
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379122.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379122.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9919500350952148
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379133.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379133.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.8768190741539001
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379144.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379144.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9995352029800415
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379155.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379155.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9921467900276184
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379166.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379166.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9867843985557556
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379177.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379177.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.553109884262085
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379188.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379188.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9503072500228882
+    },
+    {
+      "image": "Cranio_Masculino/74M_22379199.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/74M_22379199.png",
+      "source_px": [
+        512,
+        455
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9517236948013306
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843236.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843236.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9986677169799805
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843247.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843247.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9982329607009888
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843258.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843258.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999672174453735
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843269.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843269.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999785423278809
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843280.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843280.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999970197677612
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843291.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843291.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.999961256980896
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843302.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843302.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999525547027588
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843313.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843313.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999831914901733
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843324.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843324.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843335.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843335.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999992847442627
+    },
+    {
+      "image": "Cranio_Masculino/77M_71843346.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/77M_71843346.png",
+      "source_px": [
+        455,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999822378158569
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208821.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208821.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208832.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208832.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208843.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208843.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208854.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208854.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208865.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208865.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208876.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208876.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208887.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208887.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208898.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208898.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208909.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208909.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208920.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208920.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 1.0
+    },
+    {
+      "image": "Cranio_Masculino/78M_79208931.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/78M_79208931.png",
+      "source_px": [
+        470,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236145.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236145.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9967353940010071
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236156.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236156.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9939246773719788
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236167.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236167.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.7590773701667786
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236178.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236178.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.619000256061554
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236189.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236189.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9607346057891846
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236200.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236200.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9554425477981567
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236211.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236211.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9320969581604004
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236222.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236222.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9914152026176453
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236233.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236233.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9991564750671387
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236244.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236244.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9994588494300842
+    },
+    {
+      "image": "Cranio_Masculino/86M_54236255.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/86M_54236255.png",
+      "source_px": [
+        486,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9961554408073425
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888081.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888081.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9998642206192017
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888092.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888092.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9966139197349548
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888103.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888103.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9894524812698364
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888114.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888114.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9972761273384094
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888125.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888125.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9907309412956238
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888136.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888136.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.793566882610321
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888147.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888147.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.742293119430542
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888158.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888158.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9834268093109131
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888169.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888169.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.997554361820221
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888180.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888180.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.7799537181854248
+    },
+    {
+      "image": "Cranio_Masculino/87M_60888191.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/87M_60888191.png",
+      "source_px": [
+        452,
+        512
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.6486479640007019
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121669.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121669.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9997383952140808
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121680.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121680.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.999993085861206
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121691.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121691.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9987903237342834
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121702.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121702.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9963764548301697
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121713.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121713.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9990419745445251
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121724.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121724.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9976105690002441
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121735.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121735.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9794675707817078
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121746.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121746.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9998219609260559
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121757.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121757.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9999066591262817
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121768.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121768.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9880937933921814
+    },
+    {
+      "image": "Cranio_Masculino/99M_38121779.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Cranio_Masculino/99M_38121779.png",
+      "source_px": [
+        627,
+        638
+      ],
+      "pred_index": 1,
+      "pred_label": "Cranio_Masculino",
+      "confidence": 0.9994592070579529
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692839.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692839.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692850.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692850.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692861.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692861.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692872.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692872.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692883.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692883.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692894.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692894.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692905.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692905.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692916.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692916.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692927.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692927.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692938.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692938.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/10F_65692949.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/10F_65692949.png",
+      "source_px": [
+        512,
+        406
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999979734420776
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846507.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846507.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9866655468940735
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846518.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846518.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9694097638130188
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846529.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846529.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9986476302146912
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846540.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846540.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9613357186317444
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846551.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846551.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9962059259414673
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846562.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846562.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999455213546753
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846573.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846573.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9997296929359436
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846584.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846584.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.999954342842102
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846595.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846595.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999202489852905
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846606.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846606.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9959450364112854
+    },
+    {
+      "image": "Pelve_Feminina/21F_35846617.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/21F_35846617.png",
+      "source_px": [
+        541,
+        478
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9786989688873291
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396691.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396691.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396702.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396702.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396713.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396713.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396724.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396724.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396735.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396735.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396746.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396746.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396757.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396757.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396768.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396768.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396779.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396779.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396790.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396790.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/29F_75396801.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/29F_75396801.png",
+      "source_px": [
+        512,
+        341
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839927.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839927.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999488592147827
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839938.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839938.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839949.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839949.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999938011169434
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839960.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839960.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.999107301235199
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839971.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839971.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9984976053237915
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839982.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839982.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9982869029045105
+    },
+    {
+      "image": "Pelve_Feminina/34F_24839993.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24839993.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9993864297866821
+    },
+    {
+      "image": "Pelve_Feminina/34F_24840004.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24840004.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999338388442993
+    },
+    {
+      "image": "Pelve_Feminina/34F_24840015.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24840015.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999947547912598
+    },
+    {
+      "image": "Pelve_Feminina/34F_24840026.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24840026.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999979734420776
+    },
+    {
+      "image": "Pelve_Feminina/34F_24840037.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/34F_24840037.png",
+      "source_px": [
+        548,
+        403
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.9999984502792358
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721243.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721243.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721254.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721254.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721265.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721265.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721276.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721276.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721287.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721287.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721298.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721298.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721309.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721309.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721320.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721320.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721331.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721331.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721342.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721342.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/36F_35721353.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/36F_35721353.png",
+      "source_px": [
+        512,
+        363
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848056.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848056.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848067.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848067.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848078.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848078.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848089.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848089.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848100.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848100.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848111.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848111.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848122.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848122.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848133.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848133.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848144.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848144.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848155.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848155.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/37F_66848166.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/37F_66848166.png",
+      "source_px": [
+        578,
+        454
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23076947.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23076947.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23076958.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23076958.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23076969.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23076969.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23076980.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23076980.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23076991.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23076991.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23077002.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23077002.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23077013.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23077013.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23077024.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23077024.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23077035.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23077035.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23077046.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23077046.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Feminina/6F_23077057.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Feminina/6F_23077057.png",
+      "source_px": [
+        534,
+        379
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060869.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060869.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060880.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060880.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060891.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060891.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060902.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060902.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060913.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060913.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060924.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060924.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060935.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060935.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060946.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060946.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060957.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060957.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060968.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060968.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999988079071045
+    },
+    {
+      "image": "Pelve_Masculina/102M_51060979.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/102M_51060979.png",
+      "source_px": [
+        629,
+        531
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999938011169434
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614223.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614223.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999942779541016
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614234.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614234.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.999980092048645
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614245.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614245.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999892711639404
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614256.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614256.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999996423721313
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614267.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614267.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614278.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614278.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614289.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614289.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614300.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614300.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999988079071045
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614311.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614311.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614322.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614322.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/103M_59614333.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/103M_59614333.png",
+      "source_px": [
+        588,
+        476
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967276.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967276.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999849796295166
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967287.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967287.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998871088027954
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967298.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967298.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998098015785217
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967309.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967309.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.999981164932251
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967320.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967320.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999873638153076
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967331.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967331.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998689889907837
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967342.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967342.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999812841415405
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967353.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967353.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.990392804145813
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967364.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967364.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999841451644897
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967375.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967375.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9981470108032227
+    },
+    {
+      "image": "Pelve_Masculina/21M_29967386.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/21M_29967386.png",
+      "source_px": [
+        523,
+        404
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999997615814209
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668536.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668536.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668547.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668547.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668558.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668558.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668569.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668569.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668580.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668580.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668591.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668591.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668602.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668602.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668613.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668613.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668624.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668624.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668635.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668635.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/25M_50668646.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/25M_50668646.png",
+      "source_px": [
+        711,
+        590
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470806.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470806.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.5239999890327454
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470817.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470817.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.999405026435852
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470828.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470828.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999048709869385
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470839.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470839.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998123049736023
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470850.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470850.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999872446060181
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470861.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470861.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999791383743286
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470872.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470872.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999836683273315
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470883.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470883.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999992847442627
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470894.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470894.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999257326126099
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470905.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470905.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999600648880005
+    },
+    {
+      "image": "Pelve_Masculina/28M_63470916.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/28M_63470916.png",
+      "source_px": [
+        572,
+        493
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9979410767555237
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582239.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582239.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999948740005493
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582250.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582250.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999985694885254
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582261.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582261.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582272.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582272.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582283.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582283.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582294.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582294.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582305.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582305.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582316.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582316.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999997615814209
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582327.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582327.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582338.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582338.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999676942825317
+    },
+    {
+      "image": "Pelve_Masculina/36M_76582349.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/36M_76582349.png",
+      "source_px": [
+        541,
+        480
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999967813491821
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626858.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626858.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626869.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626869.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626880.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626880.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626891.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626891.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626902.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626902.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626913.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626913.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626924.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626924.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626935.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626935.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626946.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626946.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626957.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626957.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/46M_57626968.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/46M_57626968.png",
+      "source_px": [
+        598,
+        530
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406490.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406490.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406501.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406501.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406512.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406512.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406523.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406523.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406534.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406534.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406545.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406545.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406556.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406556.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406567.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406567.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406578.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406578.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406589.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406589.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/47M_61406600.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/47M_61406600.png",
+      "source_px": [
+        521,
+        376
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182244.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182244.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998118281364441
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182255.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182255.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9997987151145935
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182266.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182266.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.999995231628418
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182277.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182277.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182288.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182288.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182299.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182299.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999963045120239
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182310.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182310.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998319149017334
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182321.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182321.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999725818634033
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182332.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182332.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9997624754905701
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182343.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182343.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.99996018409729
+    },
+    {
+      "image": "Pelve_Masculina/4M_71182354.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/4M_71182354.png",
+      "source_px": [
+        774,
+        478
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9934260845184326
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094385.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094385.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094396.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094396.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094407.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094407.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094418.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094418.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094429.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094429.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094440.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094440.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094451.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094451.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094462.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094462.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094473.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094473.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094484.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094484.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/65M_52094495.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/65M_52094495.png",
+      "source_px": [
+        638,
+        485
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383192.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383192.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383203.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383203.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383214.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383214.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383225.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383225.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383236.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383236.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383247.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383247.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383258.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383258.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383269.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383269.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383280.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383280.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999992847442627
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383291.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383291.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/74M_22383302.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/74M_22383302.png",
+      "source_px": [
+        512,
+        430
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847482.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847482.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847493.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847493.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847504.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847504.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847515.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847515.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847526.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847526.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847537.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847537.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847548.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847548.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847559.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847559.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847570.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847570.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847581.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847581.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/77M_71847592.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/77M_71847592.png",
+      "source_px": [
+        512,
+        432
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213584.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213584.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9997630715370178
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213595.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213595.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999723434448242
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213606.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213606.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999990463256836
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213617.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213617.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999988079071045
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213628.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213628.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999933242797852
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213639.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213639.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999969005584717
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213650.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213650.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999994039535522
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213661.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213661.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999972581863403
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213672.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213672.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999957084655762
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213683.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213683.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9939382076263428
+    },
+    {
+      "image": "Pelve_Masculina/78M_79213694.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/78M_79213694.png",
+      "source_px": [
+        512,
+        369
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9860972762107849
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242173.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242173.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.6226927638053894
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242184.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242184.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.999153733253479
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242195.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242195.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999270439147949
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242206.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242206.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999089241027832
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242217.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242217.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999992847442627
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242228.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242228.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999892711639404
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242239.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242239.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242250.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242250.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999656677246094
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242261.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242261.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999958276748657
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242272.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242272.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999984502792358
+    },
+    {
+      "image": "Pelve_Masculina/86M_54242283.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/86M_54242283.png",
+      "source_px": [
+        562,
+        447
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9999998807907104
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892635.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892635.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9975426197052002
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892646.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892646.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9990930557250977
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892657.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892657.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9998180270195007
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892668.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892668.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9786171317100525
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892679.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892679.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9949014186859131
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892690.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892690.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.93253493309021
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892701.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892701.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.7551096081733704
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892712.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892712.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.6286954283714294
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892723.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892723.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.5019078850746155
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892734.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892734.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 0.9527028799057007
+    },
+    {
+      "image": "Pelve_Masculina/87M_60892745.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/87M_60892745.png",
+      "source_px": [
+        512,
+        434
+      ],
+      "pred_index": 2,
+      "pred_label": "Pelve_Feminina",
+      "confidence": 0.7920210957527161
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126113.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126113.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126124.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126124.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126135.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126135.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126146.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126146.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126157.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126157.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126168.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126168.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126179.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126179.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126190.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126190.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126201.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126201.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126212.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126212.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    },
+    {
+      "image": "Pelve_Masculina/99M_38126223.png",
+      "source_for_display": "$IML_WORK/gradcam_test_quaternary/Pelve_Masculina/99M_38126223.png",
+      "source_px": [
+        530,
+        355
+      ],
+      "pred_index": 3,
+      "pred_label": "Pelve_Masculina",
+      "confidence": 1.0
+    }
+  ]
+}

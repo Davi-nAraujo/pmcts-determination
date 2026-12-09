@@ -82,20 +82,20 @@ def ci(pair) -> str:
 def stage2(finished: dict) -> dict:
     rows = sorted((u["row"] for u in finished.values()),
                   key=lambda r: r["oof_case_macro_f1"], reverse=True)
-    print(f"\n{'=' * 96}\nTable 2 — architecture benchmark, 5-fold CV over the 117-subject pool "
+    print(f"\n{'=' * 96}\nTable 5 — architecture benchmark, 5-fold CV over the 117-subject pool "
           f"(ranked by case macro-F1)\n{'=' * 96}")
     print(f"{'':2}{'architecture':>18} {'params':>9} {'macro-F1':>9} {'95% CI':>16} "
           f"{'case acc':>9} {'95% CI':>16} {'image acc':>10}")
     for row in rows:
-        mark = "*" if row["predeclared"] else ""
+        mark = "*" if row.get("selected", row.get("predeclared")) else ""
         print(f"{mark:2}{row['arch']:>18} {row['parameters'] / 1e6:>8.2f}M "
               f"{row['oof_case_macro_f1']:>9.4f} {ci(row['oof_case_macro_f1_ci95']):>16} "
               f"{row['oof_case_accuracy']:>9.4f} {ci(row['oof_case_accuracy_ci95']):>16} "
               f"{row['oof_image_accuracy']:>10.4f}")
-    print(f"\n  * {units.PREDECLARED_ARCHITECTURE}: carried into stages 3-7 by prior declaration "
-          f"(deployment efficiency), not by this ranking.")
+    print(f"\n  * {units.SELECTED_ARCHITECTURE}: selected by this screening and carried into "
+          f"stages 3-7.")
 
-    reference = units.PREDECLARED_ARCHITECTURE
+    reference = units.SELECTED_ARCHITECTURE
     others = [r["arch"] for r in rows if r["arch"] != reference]
     paired = paired_against(2, reference, others) if reference in finished and others else {}
     if paired:
@@ -115,9 +115,9 @@ def stage2(finished: dict) -> dict:
                   f"{t['p_mcnemar_holm']:>7.4f}")
         print(f"  dF1 = architecture minus {reference}; McNemar = cases only the architecture "
               f"got right / cases only {reference} got right.")
-    return {"table": "Table 2", "ranked_by": "out-of-fold case-level macro-F1",
-            "predeclared": units.PREDECLARED_ARCHITECTURE, "rows": rows,
-            "paired_vs_predeclared": paired}
+    return {"table": "Table 5", "ranked_by": "out-of-fold case-level macro-F1",
+            "selected": units.SELECTED_ARCHITECTURE, "rows": rows,
+            "paired_vs_selected": paired}
 
 
 def oof_cases(stage: int, unit: str):
@@ -152,20 +152,24 @@ def paired_against(stage: int, reference: str, others: list[str]) -> dict:
 # --- stage 3 -----------------------------------------------------------------------
 
 def stage3(finished: dict) -> dict:
-    rows = [u["row"] for u in finished.values()]
+    """Stage 3 as the article reports it: fixed split, image-level test metrics.
+
+    An earlier cross-validated run of the same grid (original plan, superseded)
+    is not part of this release; see the repository history, commit aadfa86.
+    """
+    rows = [u["row"] for u in finished.values() if "test_accuracy" in u["row"]]
     for task in units.TASKS:
         subset = sorted((r for r in rows if r["task"] == task),
-                        key=lambda r: r["oof_case_macro_f1"], reverse=True)
+                        key=lambda r: r["test_accuracy"], reverse=True)
         if not subset:
             continue
-        print(f"\n{'=' * 84}\n{task}: size x augmentation, 5-fold CV\n{'=' * 84}")
-        print(f"{'scale':>8} {'condition':>10} {'macro-F1':>9} {'95% CI':>16} "
-              f"{'case acc':>9} {'95% CI':>16}")
+        print(f"\n{'=' * 84}\n{task}: size x augmentation, test partition (image level)\n{'=' * 84}")
+        print(f"{'scale':>8} {'condition':>10} {'accuracy':>9} {'correct':>9} {'macro-F1':>9}")
         for r in subset:
-            print(f"{r['scale']:>8} {r['condition']:>10} {r['oof_case_macro_f1']:>9.4f} "
-                  f"{ci(r['oof_case_macro_f1_ci95']):>16} {r['oof_case_accuracy']:>9.4f} "
-                  f"{ci(r['oof_case_accuracy_ci95']):>16}")
-    return {"table": "Table 3 / Figure 4", "rows": sorted(rows, key=lambda r: r["cell"])}
+            print(f"{r['scale']:>8} {r['condition']:>10} {r['test_accuracy']:>9.4f} "
+                  f"{r['test_correct']:>4}/{r['test_total']:<4} {r['macro_f1']:>9.4f}")
+    return {"table": "Tables 6-8 / Figure 4 (test partition)",
+            "rows": sorted(rows, key=lambda r: r["cell"])}
 
 
 # --- stage 5 -----------------------------------------------------------------------
@@ -173,22 +177,22 @@ def stage3(finished: dict) -> dict:
 def stage5(finished: dict) -> dict:
     unit = finished.get(units.TUNING_UNIT)
     if unit is None:
-        return {"table": "Table 6", "rows": []}
+        return {"table": "Table 9", "rows": []}
     row = unit["row"]
-    print(f"\nTable 6 — genetic search: best of {row['iterations']} at iteration "
+    print(f"\nTable 9 — genetic search: best of {row['iterations']} at iteration "
           f"{row['best_iteration']}, OOF case macro-F1 {row['best_oof_case_macro_f1']:.4f} "
           f"(baseline {row['baseline_oof_case_macro_f1']:.4f}, "
           f"{row['gain_over_baseline_pp']:+.2f} pp)")
     for key, value in sorted(unit["detail"]["tuned"].items()):
         print(f"    {key:18s} {value}")
-    return {"table": "Table 6", "row": row, "tuned": unit["detail"]["tuned"]}
+    return {"table": "Table 9", "row": row, "tuned": unit["detail"]["tuned"]}
 
 
 # --- stage 6 -----------------------------------------------------------------------
 
 def stage6(finished: dict) -> dict:
-    print(f"\n{'=' * 84}\nTable 7 — cross-validation of the final configuration\n{'=' * 84}")
-    out = {"table": "Table 7", "rows": {}}
+    print(f"\n{'=' * 84}\nTable 10 — cross-validation of the final configuration\n{'=' * 84}")
+    out = {"table": "Table 10", "rows": {}}
     for name in units.WEIGHTING_UNITS:
         if name not in finished:
             continue
@@ -211,7 +215,7 @@ def stage6(finished: dict) -> dict:
 
 def stage7(finished: dict) -> dict:
     rows = sorted((u["row"] for u in finished.values()), key=lambda r: r["seed"])
-    print(f"\n{'=' * 84}\nTable 8 — final model on the test partition, by seed\n{'=' * 84}")
+    print(f"\n{'=' * 84}\nTable 11 — final model on the test partition, by seed\n{'=' * 84}")
     print(f"{'seed':>6} {'macro-F1':>9} {'95% CI':>16} {'case acc':>9} {'95% CI':>16} {'image acc':>10}")
     for r in rows:
         mark = "  <- delivered" if r["delivered"] else ""
@@ -227,7 +231,7 @@ def stage7(finished: dict) -> dict:
         d = distribution["test_case_macro_f1"]
         print(f"\n  across {d['n_seeds']} seeds: case macro-F1 {d['mean']:.4f} ± {d['sd_ddof1']:.4f} "
               f"(range {d['min']:.4f}–{d['max']:.4f})")
-    return {"table": "Table 8", "delivered_seed": units.DELIVERED_SEED, "rows": rows,
+    return {"table": "Table 11", "delivered_seed": units.DELIVERED_SEED, "rows": rows,
             "seed_distribution": distribution}
 
 

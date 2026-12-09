@@ -1,4 +1,4 @@
-"""Stage 6 — the reported cross-validation (Table 7), with and without Equation 2.
+"""Stage 6 — the reported cross-validation (Table 10), with and without Equation 2.
 
 Runs the configuration fixed by stages 2-5 — YOLO26n from its ImageNet
 classification checkpoint, at 448 px, with stage 5's hyperparameters — across the
@@ -10,7 +10,7 @@ five folds of the 117-subject pool, and reports:
 
 Two units, independent of each other:
 
-    eq2    Equation 2 class weighting — the method, and Table 7
+    eq2    Equation 2 class weighting — the method, and Table 10
     none   plain cross-entropy — the ablation that tests whether weighting helps
 
 `weighting_ablation.py` compares them once both exist. This stage does NOT

@@ -31,16 +31,16 @@ authors: &authors
     affiliation: "São Carlos School of Engineering, University of São Paulo"
   - given-names: "Danilo Aires"
     family-names: "Alves"
-    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+    affiliation: "Aristoclides Teixeira Institute of Forensic Medicine (IMLAT), Goiânia"
   - given-names: "Filipe Thiago Xavier"
     family-names: "de Campos"
-    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+    affiliation: "Aristoclides Teixeira Institute of Forensic Medicine (IMLAT), Goiânia"
   - given-names: "Pedro Henrique Macedo"
     family-names: "dos Santos"
-    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+    affiliation: "Aristoclides Teixeira Institute of Forensic Medicine (IMLAT), Goiânia"
   - given-names: "Pedro Augusto Prado"
     family-names: "Mota"
-    affiliation: "Aristoclides Teixeira Institute of Forensic (IMLAT), Goiânia"
+    affiliation: "Aristoclides Teixeira Institute of Forensic Medicine (IMLAT), Goiânia"
   - given-names: "Ricardo V."
     family-names: "Godoy"
     affiliation: "São Carlos School of Engineering, University of São Paulo"
@@ -53,12 +53,12 @@ authors: &authors
 identifiers:
   - type: other
     value: "arXiv:2606.22515"
-    description: "Preprint"
+    description: "Preprint of the original submission (v1, 141 subjects); superseded by the revised manuscript this code reproduces"
 preferred-citation:
   type: article
   title: "Biological Sex Determination in Cadavers Using Deep Learning Algorithms from Computed Tomography Images of Pelvis and Skull"
   authors: *authors
   journal: "IEEE Access"
   year: 2026
-  notes: "Preprint: arXiv:2606.22515"
+  notes: "Revised manuscript, Access-2026-30215. Preprint of the original submission: arXiv:2606.22515 v1 (superseded)."
   url: "https://arxiv.org/abs/2606.22515"

@@ -63,6 +63,7 @@ results/**
 !results/**/history_*.csv
 !results/**/*.npz
 !results/**/confusion*.png
+!results/**/README.md
 results/**/weights/
 results/**/debug/
 

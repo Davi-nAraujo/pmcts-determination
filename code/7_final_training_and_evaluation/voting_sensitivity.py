@@ -5,7 +5,7 @@ case predicted, over many trials. Measured **out of fold**, on the ~230 pool
 cases of the reported cross-validation, from stored predictions — not on the
 46-case test split, for two reasons:
 
-  * it would be a further read of the partition that is read once, in stage 7;
+  * it would be a further read of the test partition, which is otherwise read only for the stage-3/4 ranking and the stage-7 evaluation;
   * every one of those 46 cases has exactly 11 projections, so at K = 11 the "random
     subset" is the whole set, nothing is sampled, and the standard deviation is
     structurally zero rather than small — not comparable to the rows above it.

@@ -1,4 +1,10 @@
-"""Stage 4 — multi-criteria selection by TOPSIS and VIKOR (Tables 4 and 5).
+"""Stage 4 — multi-criteria selection by TOPSIS and VIKOR (Tables 7 and 8).
+
+NOTE: this is the cross-validated variant of the original plan; it ranks
+cross-validated stage-3 units by their out-of-fold metrics. Those units are not
+part of this release (repository history, commit aadfa86).
+The article ranks the stage-3 cells on the test partition instead, with
+rank_mcdm_test.py, which imports the TOPSIS and VIKOR functions defined here.
 
 An implementation of the manuscript's own equations, run on the out-of-fold
 case-level metrics of the stage-3 units, so the decision matrix is measured on

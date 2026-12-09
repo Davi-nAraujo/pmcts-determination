@@ -1,8 +1,8 @@
 # Work split — units, owners, merging
 
 The GPU work is divided into **units of work** (`code/protocol/units.py`). A unit is
-one configuration across all five folds — or, in stage 7, one seed of the final
-model — and always runs start to finish on one machine. Each unit writes only its
+one configuration across all five folds — or, in stage 3, one fixed-split
+training run, and in stage 7, one seed of the final model — and always runs start to finish on one machine. Each unit writes only its
 own directory, `results/<stage>/<unit>/`, so units from different machines merge
 by committing those directories; the stage tables are then built from all of
 them by `python code/protocol/aggregate.py --all`.
@@ -41,41 +41,33 @@ in mixed precision.
 ## Stage 3 — size × augmentation × task (18 units)
 
 `python code/3_model_size_and_augmentation/run_grid.py --scales <s> --conditions <c> --tasks <t>`
-— unit name `<s>_<c>_<t>`. Up to 300 epochs, early stopping at patience 100,
-as in stage 2.
+— unit name `<s>_<c>_<t>`. This is the protocol the article reports (Section IV-B):
+each cell is trained on the training partition, early-stopped on the validation
+partition (up to 300 epochs, patience 100, 224 px, batch 32, automatic optimizer)
+and evaluated once on the test partition. A unit is one training run, not five
+folds.
 
-| units | s / epoch (fold) | est. GPU-h each | count |
-|---|---:|---:|---:|
-| `{nano,small,medium}_augyolo_{quaternary,binary}` (online only) | ~4 | ~2 | 6 |
-| `{nano,small}_{onlyours,bothaug}_{quaternary,binary}` (5× offline) | ~20 | ~8.5 | 8 |
-| `medium_{onlyours,bothaug}_{quaternary,binary}` (5× offline) | ~25 | ~10.5 | 4 |
+An earlier cross-validated run of the same grid (original plan, superseded) is
+not part of this release; it remains in the repository history (commit aadfa86).
 
-Stage 3 totals about 120 GPU-hours, ~40 hours of wall-clock on three machines;
-it is the long pole of the pipeline.
-
-Owner column: assign in the table below as units are claimed.
-
-| unit | owner | | unit | owner |
-|---|---|---|---|---|
-| `nano_augyolo_quaternary` | | | `nano_augyolo_binary` | |
-| `small_augyolo_quaternary` | | | `small_augyolo_binary` | |
-| `medium_augyolo_quaternary` | | | `medium_augyolo_binary` | |
-| `nano_onlyours_quaternary` | | | `nano_onlyours_binary` | |
-| `small_onlyours_quaternary` | | | `small_onlyours_binary` | |
-| `medium_onlyours_quaternary` | | | `medium_onlyours_binary` | |
-| `nano_bothaug_quaternary` | | | `nano_bothaug_binary` | |
-| `small_bothaug_quaternary` | | | `small_bothaug_binary` | |
-| `medium_bothaug_quaternary` | | | `medium_bothaug_binary` | |
+| units | count |
+|---|---:|
+| `{nano,small,medium}_augyolo_{quaternary,binary}` (online only) | 6 |
+| `{nano,small,medium}_{onlyours,bothaug}_{quaternary,binary}` (5× offline) | 12 |
 
 ## Stage 4 — TOPSIS / VIKOR (CPU, minutes)
 
-`python code/4_topsis_vikor_selection/rank_mcdm.py --task quaternary` (and `--task binary`),
-once all 18 stage-3 units are committed. Refuses to run on an incomplete grid.
+`python code/4_topsis_vikor_selection/rank_mcdm_test.py --task quaternary` (and `--task binary`).
+It reads the compiled test metrics `results/4_topsis_vikor_selection/test_metrics_<task>.json`
+and writes `mcdm_test_<task>.json` (Tables 7–8). `rank_mcdm.py` is the
+cross-validated variant of the original plan. It is not used by the article,
+but `rank_mcdm_test.py` imports its TOPSIS and VIKOR functions.
 
 ## Stage 5 — hyperparameter search (1 unit, sequential)
 
 `python code/5_hyperparameter_optimization/tune_cv.py` — unit `ga_search`.
-100 candidates × 5 folds × 30 epochs at 448 px. The search is sequential by
+Budgeted at 100 candidates × 5 folds × 30 epochs at 448 px; the run reported
+in the article stopped after iteration 70 (`TUNED_HP_partial_71of100.yaml`). The search is sequential by
 nature (each candidate is bred from the ones before it), so it runs on one
 machine; `--resume` continues an interrupted search exactly where it stopped.
 
@@ -90,14 +82,14 @@ machine; `--resume` continues an interrupted search exactly where it stopped.
 
 | unit | est. GPU-h | owner |
 |---|---:|---|
-| `eq2` (Table 7) | ~1 | |
+| `eq2` (Table 10) | ~1 | |
 | `none` (ablation) | ~1 | |
 
 ## Stage 7 — final model × 5 seeds (5 units)
 
 `python code/7_final_training_and_evaluation/final_train.py --seed <S>`, then
 `python code/7_final_training_and_evaluation/eval.py --seed <S>` — unit `seed_<S>`.
-Seed 42 is the delivered model.
+Seed 42 is the delivered model, the one the article reports (Table 11).
 
 | unit | est. GPU-h | owner |
 |---|---:|---|

@@ -1,4 +1,4 @@
-"""The four Keras arms of Table 2, one script.
+"""The four Keras arms of Table 5, one script.
 
     VGG16 · ResNet50 · ConvNeXt-Tiny · EfficientNetV2-B0
 

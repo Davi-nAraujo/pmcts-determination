@@ -1,4 +1,4 @@
-"""ViT-B/16 arm of Table 2 (PyTorch + timm).
+"""ViT-B/16 arm of Table 5 (PyTorch + timm).
 
 Shares the settings of every other stage-2 arm (docs/METHODOLOGY.md):
 ImageNet-pretrained backbone fine-tuned end to end, 224 px, up to 300 epochs

@@ -1,7 +1,7 @@
 """Units of work: what one machine runs, and how its result is written.
 
-A unit is one configuration across all five folds (or, in stage 7, one seed of
-the final model), always run start to finish on one machine. Stages are
+A unit is one configuration across all five folds (or, in stage 3, one
+fixed-split training run; in stage 7, one seed of the final model), always run start to finish on one machine. Stages are
 sequential; units within a stage are independent and can be split across
 machines (docs/WORK_SPLIT.md).
 
@@ -40,11 +40,13 @@ STAGE_DIRS = {
 
 # --- the units of each stage, fixed before any is run ----------------------------
 
-# Stage 2: every arm is benchmarked; none is selected here. YOLO26n is carried
-# into stages 3-7 by prior declaration (docs/METHODOLOGY.md), not by its rank.
+# Stage 2: the seven arms are screened by 5-fold CV and the best one (Table 5),
+# YOLO26n, is carried into stages 3-7 (docs/METHODOLOGY.md). It is also the
+# reference arm of the paired tests.
 ARCHITECTURES = ["convnext_tiny", "efficientnetv2b0", "resnet50", "vgg16",
                  "vitb16", "yolo11n", "yolo26n"]
-PREDECLARED_ARCHITECTURE = "yolo26n"
+SELECTED_ARCHITECTURE = "yolo26n"
+PREDECLARED_ARCHITECTURE = SELECTED_ARCHITECTURE  # old name, kept for compatibility
 
 # Stage 3: scale x augmentation condition x task formulation.
 SCALES = ["nano", "small", "medium"]

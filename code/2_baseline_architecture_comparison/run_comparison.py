@@ -1,14 +1,13 @@
-"""Stage 2 — the seven-architecture benchmark (Table 2), scored by cross-validation.
+"""Stage 2 — the seven-architecture benchmark (Table 5), scored by cross-validation.
 
     ConvNeXt-Tiny · EfficientNetV2-B0 · ResNet50 · VGG16 · ViT-B/16 · YOLO11n · YOLO26n
 
-**This stage benchmarks; it does not select.** YOLO26n is carried into stages 3-7
-by a declaration made before any run, for deployment efficiency (~1.5 M
-parameters against ~24 M for ResNet50 and ~86 M for ViT-B/16) — see
-docs/METHODOLOGY.md. Table 2 ranks all seven by out-of-fold case-level macro-F1
-with 95% intervals and parameter counts, and whatever that ranking shows is
-reported as it is. `protocol/aggregate.py` tests each arm against YOLO26n on the
-same out-of-fold cases.
+**This stage selects the architecture** carried into stages 3-7 (Table 5,
+article Section IV-A). Table 5 ranks all seven by out-of-fold case-level
+macro-F1, with 95% intervals and parameter counts. YOLO26n came first (219/230
+cases, against 218/230 for YOLO11n) and was carried forward. See
+docs/METHODOLOGY.md. `protocol/aggregate.py` tests each arm against YOLO26n on
+the same out-of-fold cases.
 
 Every arm shares:
 
@@ -24,7 +23,7 @@ monitor, batch size and head — is each framework's standard recipe
 Each architecture is one unit of work (protocol/units.py): it runs all five
 folds on one machine and writes results/2_baseline_architecture_comparison/<arch>/.
 The Keras arms run in the iml-tf environment as subprocesses; the torch arms run
-here. Table 2 is built afterwards from all units by `protocol/aggregate.py`.
+here. Table 5 is built afterwards from all units by `protocol/aggregate.py`.
 
     python code/2_baseline_architecture_comparison/run_comparison.py --arch resnet50
     python code/2_baseline_architecture_comparison/run_comparison.py --all
@@ -166,7 +165,7 @@ def evaluate_arch(arch: str, args, folds) -> dict:
 
     row = {
         "arch": arch,
-        "predeclared": arch == units.PREDECLARED_ARCHITECTURE,
+        "selected": arch == units.SELECTED_ARCHITECTURE,
         "parameters": parameters,
         "folds_run": [f.index for f in folds],
         "oof_case_macro_f1": cases["macro_f1"],
@@ -217,7 +216,7 @@ def main() -> int:
     for arch in selected:
         evaluate_arch(arch, args, folds)
 
-    print("\nTable 2 is built from every finished unit, on any machine, by:")
+    print("\nTable 5 is built from every finished unit, on any machine, by:")
     print("    python code/protocol/aggregate.py --stage 2")
     return 0
 

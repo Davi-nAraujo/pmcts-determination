@@ -1,4 +1,4 @@
-"""Stage 5 — genetic hyperparameter search, scored by cross-validation (Table 6).
+"""Stage 5 — genetic hyperparameter search, scored by cross-validation (Table 9).
 
 A genetic algorithm with Ultralytics' own evolution operators, re-implemented
 in-process so that each candidate is scored the way everything else in this
@@ -266,7 +266,7 @@ def main() -> int:
 
     if best["score"] - baseline_score < 0.005:
         print("\nNOTE: the search gained less than half a point over the documented")
-        print("      baseline. Report Table 6 as the configuration used, not as a")
+        print("      baseline. Report Table 9 as the configuration used, not as a")
         print("      demonstrated improvement.")
     return 0
 
